@@ -1,0 +1,1 @@
+Bienvenue sur la version française du wiki DiBL !
