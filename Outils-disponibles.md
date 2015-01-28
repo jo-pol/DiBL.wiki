@@ -6,5 +6,5 @@
     * Des [grilles polaires](https://github.com/jo-pol/DiBL/wiki/Polar-Grids)
     * Des [grilles rectangulaires](http://web.uvic.ca/~vmi/laceTools/Inkscape1/inkscape1.html)
     * Des fonds pour des [modèles de paires transversales](http://web.uvic.ca/~vmi/laceTools/Inkscape1/inkscape1.html)
-* Un ancien [générateur en ligne](https://cdn.rawgit.com/jo-pol/DiBL/web/flanders/original.html) pour les fonds de Flandres (aucune installation n'est nécessaire, l'implémentation est basée sur gif / javascript, il est conservé pour des raisons historiques)
+* Un ancien [générateur en ligne](https://cdn.rawgit.com/jo-pol/DiBL/web/flanders/original.html) pour les fonds de Flandres (aucune installation n'est nécessaire, l'implémentation est basée sur gif / javascript. Il est conservé pour des raisons historiques)
 
