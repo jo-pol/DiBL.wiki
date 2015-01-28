@@ -1,17 +1,32 @@
-Please add translated French pages here.
+[[Outils disponibles]]
+* Générateurs de fonds/réseaux hors-ligne (java/svg):
+  * [Flandres]
+  * [diagonal]
+  * [entrelacé]
+* [[ Extensions Inkscape | Installer Extensions Inkscape ]]
+  * [[Grilles polaires]]
+  * [Style de fil]
+  * [Grille rectangulaire] et des fonds/réseaux depuis des modèles de paires transversales
+* Générateur de fonds/résaux en ligne
+  * [Flandres (js/gif)]
 
+[[Des modèles de pavages]]
+* [[Installer Générateurs | Installer Générateurs des modèles de pavages]]
+* [[Éditer un diagramme]]
+* [[Prolonger la palette des points pour un modèle]]
+* [[Créer de nouveaux modèles]]
+* [[Conventions et Annotations]]
+* [[fichiers de saisie | Des tuiles et la matrice dans des fichiers de saisie]]
 
-
-
-
-[Flanders]: https://cdn.rawgit.com/jo-pol/DiBL/master/standalone/tiles/dibl-tiles/src/main/assembly/web/flanders.html
+[Flandres]: https://cdn.rawgit.com/jo-pol/DiBL/master/standalone/tiles/dibl-tiles/src/main/assembly/web/flanders.html
 
 [diagonal]: https://cdn.rawgit.com/jo-pol/DiBL/master/standalone/tiles/dibl-tiles/src/main/assembly/web/diagonal.html
 
-[interleaved]: https://cdn.rawgit.com/jo-pol/DiBL/master/standalone/tiles/dibl-tiles/src/main/assembly/web/interleaved.html
+[entrelacé]: https://cdn.rawgit.com/jo-pol/DiBL/master/standalone/tiles/dibl-tiles/src/main/assembly/web/interleaved.html
 
-[design]: https://cdn.rawgit.com/wiki/jo-pol/DiBL/BobbinLaceDiagramTemplates.pdf
+[Flandres (js/gif)]: https://cdn.rawgit.com/jo-pol/DiBL/master/web/flanders/original.html
 
-[Flanders (js/gif)]: https://cdn.rawgit.com/jo-pol/DiBL/master/web/flanders/original.html
+[Grille rectangulaire]: http://web.uvic.ca/~vmi/laceTools/Inkscape1/inkscape1.html
 
-[grounds]: http://web.uvic.ca/~vmi/laceTools/Inkscape1/inkscape1.html
+[Style de fil]: Éditer-un-diagramme#Apply_color_to_the_threads
+
