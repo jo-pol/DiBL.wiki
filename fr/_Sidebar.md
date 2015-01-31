@@ -18,7 +18,7 @@
 * [[Conventions et Annotations]]
 * [[fichiers de saisie | Des tuiles et la matrice dans des fichiers de saisie]]
 
-[Flandres]: https://cdn.rawgit.com/jo-pol/DiBL/master/standalone/tiles/dibl-tiles/src/main/assembly/web/flanders.html
+[Flandres]: https://cdn.rawgit.com/jo-pol/DiBL/master/standalone/tiles/dibl-tiles/src/main/assembly/web/flanders-fr.html
 
 [diagonal]: https://cdn.rawgit.com/jo-pol/DiBL/master/standalone/tiles/dibl-tiles/src/main/assembly/web/diagonal.html
 

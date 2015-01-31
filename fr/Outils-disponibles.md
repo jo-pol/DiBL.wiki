@@ -1,5 +1,5 @@
 * Des générateurs hors-ligne (implémentation basée sur les langages SVG / java) de modèles de pavages alias de diagrammes de travail pour :
-    * [Des fonds de Flandres](https://cdn.rawgit.com/jo-pol/DiBL/standalone/tiles/dibl-tiles/src/main/assembly/web/flanders.html)
+    * [Des fonds de Flandres](https://cdn.rawgit.com/jo-pol/DiBL/standalone/tiles/dibl-tiles/src/main/assembly/web/flanders-fr.html)
     * Des modèles de diagrammes de travail de paires transversales [diagonales](https://cdn.rawgit.com/jo-pol/DiBL/standalone/tiles/dibl-tiles/src/main/assembly/web/diagonal.html) / [entrelacées](https://cdn.rawgit.com/jo-pol/DiBL/standalone/tiles/dibl-tiles/src/main/assembly/web/interleaved.html)
 * Des extensions pour Inkscape ([[les instructions d'installation | Installer-Extensions-Inkscape]] : leur implementation est basée sur les langages SVG / Python)
     * Le [[style de fil]] : un outil ajoute la couleur aux diagrammes de fils parmi les [[modèles de pavage | Des-modèles-de-pavages]]
