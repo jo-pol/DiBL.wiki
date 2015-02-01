@@ -1,7 +1,6 @@
-Please do not edit this version of the footer.
+Please DO NOT EDIT the sidebar or footer with the web interface.
 
-If you see this text online while you are not editing,
-please mail a techie or create an issue with the address of the page.
+Ask a techie for help with an email or create an issue. 
+If any page has a wrong sidebar or footer, add the address of the page to the request.
 The main section of the page should be moved to the proper folder.
-That can not be done with the web interface.
 
