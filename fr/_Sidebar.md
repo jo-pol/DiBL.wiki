@@ -20,9 +20,9 @@
 
 [Flandres]: https://cdn.rawgit.com/jo-pol/DiBL/master/standalone/tiles/dibl-tiles/src/main/assembly/web/flanders-fr.html
 
-[diagonal]: https://cdn.rawgit.com/jo-pol/DiBL/master/standalone/tiles/dibl-tiles/src/main/assembly/web/diagonal.html
+[diagonal]: https://cdn.rawgit.com/jo-pol/DiBL/master/standalone/tiles/dibl-tiles/src/main/assembly/web/diagonal-fr.html
 
-[entrelacé]: https://cdn.rawgit.com/jo-pol/DiBL/master/standalone/tiles/dibl-tiles/src/main/assembly/web/interleaved.html
+[entrelacé]: https://cdn.rawgit.com/jo-pol/DiBL/master/standalone/tiles/dibl-tiles/src/main/assembly/web/interleaved-fr.html
 
 [Flandres (js/gif)]: https://cdn.rawgit.com/jo-pol/DiBL/master/web/flanders/original.html
 
