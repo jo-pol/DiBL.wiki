@@ -3,10 +3,11 @@
   * [Flanders]
   * [diagonal]
   * [interleaved]
-* [[ Inkscape Extensions | Install Inkscape Extensions ]]
-  * [[Polar Grids]]
+* Inkscape Extensions
+  * [[ Install | Install Inkscape Extensions ]]
+  * [[polar | Polar Grids ]]/[orthogonal] grids
   * [[thread style | Edit Diagrams#Apply_color_to_the_threads]]
-  * [grounds] and rectangular grids
+  * [grounds]
 * Online ground generator
   * [Flanders (js/gif)]
 
@@ -36,3 +37,4 @@
 [Flanders (js/gif)]: https://cdn.rawgit.com/jo-pol/DiBL/master/web/flanders/original.html
 
 [grounds]: http://web.uvic.ca/~vmi/laceTools/Inkscape1/inkscape1.html
+[orthogonal]: http://web.uvic.ca/~vmi/laceTools/Inkscape1/inkscape1.html
