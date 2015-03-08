@@ -5,7 +5,7 @@
   * [interleaved]
 * Inkscape Extensions
   * [[ Install | Install Inkscape Extensions ]]
-  * [[polar | Polar Grids ]]/[orthogonal] grids
+  * [[polar | Polar Grids ]] / [orthogonal] grids
   * [[thread style | Edit Diagrams#Apply_color_to_the_threads]]
   * [grounds]
 * Online ground generator
