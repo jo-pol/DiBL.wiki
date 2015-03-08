@@ -3,7 +3,7 @@
   * [Flandres]
   * [diagonal]
   * [entrelacé]
-* [[ Extensions Inkscape | Installer Extensions Inkscape ]]
+* [[ Extensions Inkscape | Installer les Extensions dans Inkscape ]]
   * [[Grilles polaires]]
   * [Style de fil]
   * [Grille rectangulaire] et des fonds/réseaux depuis des modèles de paires transversales
