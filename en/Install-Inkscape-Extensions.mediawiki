@@ -82,9 +82,17 @@ Location of the extension folder:
 | /usr/share/inkscape/extensions
 |-
 | '''Mac OS X'''
-| /Applications/Inkscape.app/Contents/Resources/extensions <br><br> With the Finder: <br> - applications <br> - right-click Inkscape <br> - show contents <br> - drill down to Resources/extensions 
+| /Applications/Inkscape.app/Contents/Resources/extensions 
 |-
 |}
+
+Mac OS X won't show the folder in the "finder" witout a special trick:
+
+* select "applications" in the left panel
+* right-click "Inkscape"
+* from the pop-up menu select "show contents"
+* drill down to Resources/extensions 
+
 
 = Launch the tools =
 
