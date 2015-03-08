@@ -7,7 +7,7 @@ It is very similar to Adobe Illustrator.
 You can download Inkscape from the following website: 
 [http://www.inkscape.org/en/download/ www.inkscape.org]
 
-Note: If you are using Mac OS X Mountain Lion (10.8) or higher, you will need to take some 
+If you are using Mac OS X Mountain Lion (10.8) or higher, you will need to take some 
 [http://wiki.inkscape.org/wiki/index.php/Installing_Inkscape#Installing_on_a_Mac extra steps] 
 in order to make Inkscape work.
 
@@ -18,18 +18,49 @@ in order to make Inkscape work.
 the latest dibl-inkscape file that matches you system:
 
 {| class="wikitable"
-| windows 
+| '''windows''' 
 | .zip
 |-
-| other systems  
+| '''other systems'''
 | .tar.gz
 |-
 |}
 
 The download contains a folder with input files and pairs of the following types of files: 
 
-* lace_XXX.inx
-* lace_XXX.py
+{| class="wikitable"
+| '''file'''
+| '''purpose'''*
+|-
+| lace_XXX.inx  
+| defines the dialog
+|-
+| lace_XXX.py  
+| executes the command 
+|-
+|}
+
+<nowiki>*</nowiki>: For more information, consult the 
+[http://wiki.inkscape.org/wiki/index.php/Script_extensions#Installing Inkscape Extensions wiki page]. 
+For more extensions consult the [http://wiki.inkscape.org/wiki/index.php/Extension_repository repository page].
+
+{| class="wikitable"
+| '''XXX'''
+| '''user guide'''
+|-
+| grid  
+| generate [http://web.uvic.ca/~vmi/laceTools/Inkscape1/inkscape1.html orthogonal] grids
+|-
+| polar  
+| generate [[Polar-Grids | polar]] grids
+|-
+| thread_style  
+| change [[ Edit-Diagrams#Apply_color_to_the_threads | color or width ]] of individual threads
+|-
+| ground  
+|  generate [ http://web.uvic.ca/~vmi/laceTools/Inkscape1/inkscape1.html pair traversal ] diagrams
+|-
+|}
 
 
 = Install the extensions =
@@ -41,34 +72,25 @@ You may need administrators rights for the latter.
 Location of the extension folder:
 
 {| class="wikitable"
-| Windows        
+| '''Windows'''
 | C:\Program Files\Inkscape\share\extensions
 |-
-| Windows 64 bit 
-|`C:\Program Files (x86)\Inkscape\share\extensions
+| '''Windows 64 bit'''
+|C:\Program Files (x86)\Inkscape\share\extensions
 |-
-| Linux          
+| '''Linux'''
 | /usr/share/inkscape/extensions
 |-
-| Mac OS X       
+| '''Mac OS X'''
 | /Applications/Inkscape.app/Contents/Resources/extensions <br><br> With the Finder: <br> - applications <br> - right-click Inkscape <br> - show contents <br> - drill down to Resources/extensions 
+|-
 |}
-
-For more information, consult the 
-[http://wiki.inkscape.org/wiki/index.php/Script_extensions#Installing Inkscape Extensions wiki page]. 
-For more extensions consult the [http://wiki.inkscape.org/wiki/index.php/Extension_repository repository page].
-
 
 = Launch the tools =
 
 When you start Inkscape, if the lace tool extensions are installed correctly 
 you should see a menu called "Bobbin Lace" under the main "Extensions" menu. 
 Under the "Bobbin Lace" menu you will see an option for each pair of the installed inx/py files.
-Consult the links below the screen shot for explanations per Inkscape extension.
+Consult the links listed above per extension for explanations.
 
 [[https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/LaunchInkscapeExtensions.png]]
-
-Further details:
-* [[Edit-Diagrams#Apply_color_to_the_threads | thread style]] a tool add color to the threads in generated [https://cdn.rawgit.com/jo-pol/DiBL/standalone/tiles/dibl-tiles/src/main/assembly/web/diagonal.html diagonal] / [https://cdn.rawgit.com/jo-pol/DiBL/standalone/tiles/dibl-tiles/src/main/assembly/web/interleaved.html interleaved] diagrams
-* [[Polar Grids]]
-* Lace [http://web.uvic.ca/~vmi/laceTools/Inkscape1/inkscape1.html grids (rectangular) and grounds]
