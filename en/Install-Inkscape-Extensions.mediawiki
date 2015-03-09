@@ -64,7 +64,7 @@ For more extensions consult InkScape's [http://wiki.inkscape.org/wiki/index.php/
 = Install the extensions =
 
 Extract the files from the zip file, 
-put the input folder were you can easily reach them, 
+put the "input" folder were you can easily reach them, 
 place the inx/py pairs of files in the Inkscape extensions folder. 
 You may need administrators rights for the latter.
 Location of the extension folder:
