@@ -15,34 +15,30 @@ in order to make Inkscape work.
 = Download lace extensions =
 
 [http://download.dibl.googlecode.com/git/ Download]
-the latest dibl-inkscape file that matches you system:
+the latest dibl-inkscape file that matches your system:
+.zip for windows, .tar.gz for other systems.
+Both downloads contain the same set of files: 
 
 {| class="wikitable"
-| '''windows''' 
-| .zip
+| '''file(s)'''
+| '''purpose'''
 |-
-| '''other systems'''
-| .tar.gz
-|-
-|}
-
-The download contains a folder with input files and pairs of the following types of files: 
-
-{| class="wikitable"
-| '''file'''
-| '''purpose'''*
+| GPL_3.0_LICENSE.txt
+| a contract
 |-
 | lace_XXX.inx  
-| defines the dialog
+| defines the dialog of an extension
 |-
 | lace_XXX.py  
-| executes the command 
+| executes the command using parameters from the dialog 
+|-
+| input/XXX/*
+| the dialog may ask for the name of one of these files 
 |-
 |}
 
-<nowiki>*</nowiki>: For more information, consult the 
-[http://wiki.inkscape.org/wiki/index.php/Script_extensions#Installing Inkscape Extensions wiki page]. 
-For more extensions consult the [http://wiki.inkscape.org/wiki/index.php/Extension_repository repository page].
+Consult the user guides listed below for the individual extensions and the
+[http://wiki.inkscape.org/wiki/index.php/Script_extensions#Installing InkScape wiki] for extensions in general. 
 
 {| class="wikitable"
 | '''XXX'''
@@ -61,6 +57,8 @@ For more extensions consult the [http://wiki.inkscape.org/wiki/index.php/Extensi
 |  generate [ http://web.uvic.ca/~vmi/laceTools/Inkscape1/inkscape1.html pair traversal ] diagrams
 |-
 |}
+
+For more extensions consult InkScape's [http://wiki.inkscape.org/wiki/index.php/Extension_repository repository page].
 
 
 = Install the extensions =
