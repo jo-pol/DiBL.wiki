@@ -65,8 +65,9 @@ For more extensions consult InkScape's [http://wiki.inkscape.org/wiki/index.php/
 
 Extract the files from the zip file, 
 put the "input" folder were you can easily reach them, 
-place the inx/py pairs of files in the Inkscape extensions folder. 
-You may need administrators rights for the latter.
+place the inx/py pairs of files in the Inkscape extensions folder.
+Your system may or may not have a special administrator configured. 
+You need administrators rights to put the inx/py file in the extension folder.
 Location of the extension folder:
 
 {| class="wikitable"
