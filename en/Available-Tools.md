@@ -1,6 +1,6 @@
 * Offline generators (implementation based on svg / java) of tiled templates alias working diagrams of 
- * [[Flanders grounds | https://cdn.rawgit.com/jo-pol/DiBL/master/standalone/tiles/dibl-tiles/src/main/assembly/web/flanders.html ]]
- * working diagrams of [[diagonal | https://cdn.rawgit.com/jo-pol/DiBL/master/standalone/tiles/dibl-tiles/src/main/assembly/web/diagonal.html ]] / [[interleaved | https://cdn.rawgit.com/jo-pol/DiBL/master/standalone/tiles/dibl-tiles/src/main/assembly/web/interleaved.html ]] pair traversal patterns
+ * [[Flanders grounds | https://cdn.rawgit.com/jo-pol/DiBL/48644a0/standalone/tiles/dibl-tiles/src/main/assembly/web/tabs.html#tab1 ]]
+ * working diagrams of [[diagonal | https://cdn.rawgit.com/jo-pol/DiBL/48644a0/standalone/tiles/dibl-tiles/src/main/assembly/web/tabs.html#tab2 ]] / [[interleaved | https://cdn.rawgit.com/jo-pol/DiBL/48644a0/standalone/tiles/dibl-tiles/src/main/assembly/web/tabs.html#tabs3 ]] pair traversal patterns
 * Inkscape extensions ([[installation instructions | Install Inkscape Extensions ]], implementation based on svg / python based)
  * [[thread style | Edit Diagrams ]] a tool add color to the thread diagrams among the [[tiled templates]]
  * [[ polar grids | Polar Grids ]]
