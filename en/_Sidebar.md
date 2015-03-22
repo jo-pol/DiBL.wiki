@@ -1,5 +1,5 @@
 [[Available Tools]]
-* [Offline] tiled template generators (java/svg)
+* [Offline] ground generators (java/svg)
 * [Online] ground generator (js/gif)
 * Inkscape Extensions
   * [[ Install | Install Inkscape Extensions ]]
