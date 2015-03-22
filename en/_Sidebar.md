@@ -1,11 +1,12 @@
-[[Available Tools]]
-* [Offline] ground generators (java/svg)
-* [Online] ground generator (js/gif)
-* Inkscape Extensions
-  * [[ Install | Install Inkscape Extensions ]]
-  * [[polar | Polar Grids ]] / [orthogonal] grids
-  * [[thread style | Edit Diagrams#Apply_color_to_the_threads]]
-  * [grounds]
+Ground generators
+* [Offline] \(java/svg, see [[Tiled Templates]])
+* [Online] \(js/gif)
+
+Inkscape Extensions
+* [[ Install | Install Inkscape Extensions ]]
+* [[polar | Polar Grids ]] / [orthogonal] grids
+* [[thread style | Edit Diagrams#Apply_color_to_the_threads]]
+* [grounds]
 
 [[Tiled Templates]]
 * [[Install Generators | Install Template Generators]]
