@@ -15,9 +15,9 @@ The concept of pair traversal patterns is introduced by
 == Preview ==
 
 The pages in the delivered web folder demonstrate the possibilities of the currently implemented templates:
-[[diagonal | https://cdn.rawgit.com/jo-pol/DiBL/master/standalone/tiles/dibl-tiles/src/main/assembly/web/diagonal.html ]]
+[[diagonal | https://cdn.rawgit.com/jo-pol/DiBL/4209f63/standalone/tiles/dibl-tiles/src/main/assembly/web/tabs.html#tab2 ]]
 /
-[[interleaved | https://cdn.rawgit.com/jo-pol/DiBL/master/standalone/tiles/dibl-tiles/src/main/assembly/web/interleaved.html ]] 
+[[interleaved | https://cdn.rawgit.com/jo-pol/DiBL/4209f63/standalone/tiles/dibl-tiles/src/main/assembly/web/tabs.html#tab3 ]] 
 traversal patterns and 
 [[Flanders | https://cdn.rawgit.com/jo-pol/DiBL/master/web/flanders/original.html ]] 
 grounds. 

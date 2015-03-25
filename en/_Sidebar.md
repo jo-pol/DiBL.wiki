@@ -23,7 +23,7 @@
 * [[Tiled templates Compared With Bobbinwork]]
 * [[Why no interleaved patterns? | No Interleaved]]
 
-[Offline]: https://cdn.rawgit.com/jo-pol/DiBL/48644a0/standalone/tiles/dibl-tiles/src/main/assembly/web/tabs.html
+[Offline]: https://cdn.rawgit.com/jo-pol/DiBL/4209f63/standalone/tiles/dibl-tiles/src/main/assembly/web/tabs.html
 
 [design]: https://cdn.rawgit.com/wiki/jo-pol/DiBL/BobbinLaceDiagramTemplates.pdf
 
