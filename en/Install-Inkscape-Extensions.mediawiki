@@ -14,8 +14,8 @@ in order to make Inkscape work.
 
 = Download lace extensions =
 
-[http://download.dibl.googlecode.com/git/ Download]
-the latest dibl-inkscape file that matches your system:
+Find the latest [https://github.com/jo-pol/DiBL/releases DiBL inkscape release] and 
+download the dibl-inkscape file that matches your system:
 .zip for windows, .tar.gz for other systems.
 Both downloads contain the same set of files: 
 
