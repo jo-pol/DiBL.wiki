@@ -2,10 +2,9 @@
 
 For now you have to follow the next steps:
 
-* Download and unpack the latest [[zip | http://web.archive.org/web/20150322184621/http://download.dibl.googlecode.com/git/dibl-inkscape-0.5.2-bin.tar.gz]] (Windows) or [[tar.gz | http://web.archive.org/web/20150322184728/http://download.dibl.googlecode.com/git/dibl-inkscape-0.5.2-bin.zip]] (roughly 10% smaller but Mac/Unix only).
-
+* Find the latest [[tiles release | https://github.com/jo-pol/DiBL/releases ]]
+* Download and unpack the zip (Windows) or tar.gz (roughly 10% smaller but Mac/Unix only).
 * Go to the unzipped folder. For example: <code>my documents\dibl-cmd-0.1.2-bin\dibl-cmd-0.1.2</code>
-
 * The pages in the unzipped web folder show how to proceed, see also the unzipped README for a detailed help command. 
 
 
