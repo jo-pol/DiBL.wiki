@@ -26,6 +26,8 @@ Use [http://tavmjong.free.fr/INKSCAPE/MANUAL/html/Glossary.html#rubberband rubbe
 or (with InkScape version 0.91) the [https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/polar-find.png find] function, 
 search for "mm per dot", check the radio button for ''attributes'', under ''options'' uncheck ''all types'' and check ''groups''.
 
+== Merge grids ==
+
 For a grid with a 90° angle, you can merge two grids with 45°. 
 Generate the same grid twice, the second time with a slightly smaller outer diameter.
 The diameter of the second circle from the outside is the new outer diameter.
@@ -38,6 +40,8 @@ For a honeycomb grid you can cover one grid, with a similar one in white.
 Divide the number of dots by two for the second grid.
 Make the dots larger to compensate for the inaccuracies that are visible in the screenshot. 
 [https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/polar-honeycomb.png [[https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/polar-honeycomb.png]]]
+
+== Concentric grids ==
 
 Seamless multiple concentric grids needs more explanation.
 The inner diameter is not an exact value,
@@ -67,6 +71,7 @@ The angle of the polar grid is kept constant with the following theory.
 <img src="https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/angle.gif" alt="grid-math.gif" title="grid-math.gif">
 
 When <em>a</em> is small and <em>r</em> large, the small edge of the pie could be considered straight.
+The inaccuracies in the honeycomb example shows that <em>a</em> is not really small and <em>r</em> not really large.
 
 With <em>b = 45</em> degrees, <em>r<sub>1</sub></em> equals the small pie edge.
 
