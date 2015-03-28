@@ -73,4 +73,4 @@ This Java/SVG based
 [https://github.com/jo-pol/DiBL/tree/master/standalone/grids/dibl-polar proof of concept]
 is a stripped version of the stand alone Java based version in the 
 [https://github.com/jo-pol/bobbinwork BobbinWork] project, the interface of this old generator
-([http://web.archive.org/web/20150315132004/http://code.google.com/p/bobbinwork/downloads/detail?name=bwpGrid-rel-2.0.115.jar&can=1&q= download]) might be challenging.
+([http://web.archive.org/web/*/https://bobbinwork.googlecode.com/files/bwpGrid-rel-2.0.115.jar download]) might be challenging.
