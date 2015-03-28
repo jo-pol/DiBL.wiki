@@ -4,12 +4,17 @@ Polar grids generate patterns of dots that are more dense near the middle of the
 
 = Usage Example =
 
+Generating a grid is quite straightforward with the dialog.
+But keep reports in mind to calculate the desired number of dots. 
+For example: if the desired design has Torchon fans along the outside,
+the number of pins for the grid needs to be a multiple of the number of footside spaces required for that fan.
+
+Seamless multiple concentric grids become easier with a little more explanation.
 The generated dots are grouped per circle. 
 The screenshot has the second circle of red dots selected.
 The dialog on the right shows the properties of the group.
 The status line at the bottom shows the number of dots on the circle, 
 annotated with a red circle.
-
 
 The diameter of the selected circle of red dots
 (annotated with a red circle at the right of the screen shot)
@@ -20,12 +25,8 @@ The ratio of dots between the green and red grid in the example is 2:3 that diff
 [https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/asym-spider.svg asymmetrical spiders]: 
 four legs on the inside, six on the outside. 
 
-Think of reports to calculate the desired number of dots. 
-For example: if the desired design has fans along the outside,
-the number of pins for the grid needs to be a multiple of the number of footside spaces required for that fan.
-
-[[https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/polar-example.png]]
- 
+[https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/polar-example.png [[https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/polar-example.png]]]
+click the image to zoom in
 
 = Math =
 
