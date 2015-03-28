@@ -17,7 +17,7 @@ the number of pins for the grid needs to be a multiple of the number of footside
 
 The generated dots are grouped per circle. 
 For accurate advanced usage you need to show the properties of such a group.
-Among other thins, the properties show the distance between pins,
+Among other things, the properties show the distance between pins,
 a value that should match more or less your [http://bobbin-lace.wikispaces.com/Thread+width+and+pattern+size thread size].
 
 For a grid with a 90° angle, you can merge two grids with 45°. 
