@@ -36,9 +36,11 @@ The screenshot uses different colors to show the effect.
 Click the screenshot to zoom in.  
 [https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/polar-90degrees.png [[https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/polar-90degrees.png]]]
 
-For a honeycomb grid you can cover one grid, with a similar one in white. 
-Divide the number of dots by two for the second grid.
-Make the dots larger to compensate for the inaccuracies that are visible in the screenshot. 
+For a honeycomb grid you can cover one grid, with a similar one in white.
+We have at least two variants:
+*  both 30° and divide the number of dots by two for the second grid
+*  first 60°, second 30° and divide the number of dots by three
+Make the dots larger to compensate for the inaccuracies that are visible in the screenshot for the first variant. 
 [https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/polar-honeycomb.png [[https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/polar-honeycomb.png]]]
 
 == Concentric grids ==
