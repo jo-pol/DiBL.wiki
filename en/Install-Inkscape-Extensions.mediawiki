@@ -37,8 +37,9 @@ Both downloads contain the same set of files:
 |-
 |}
 
-Consult the user guides listed below for the individual extensions and the
-[http://wiki.inkscape.org/wiki/index.php/Script_extensions#Installing InkScape wiki] for extensions in general. 
+For the very latest version you may download the raw files directly from the [https://github.com/jo-pol/DiBL/tree/master/inkscape/src/main/assembly/dist code files].
+Consult the user guides listed below for the individual extensions. For InkScape extensions in general: 
+[http://wiki.inkscape.org/wiki/index.php/Script_extensions#Installing wiki], [http://wiki.inkscape.org/wiki/index.php/Extension_repository repository]. 
 
 {| class="wikitable"
 | '''XXX'''
@@ -57,8 +58,6 @@ Consult the user guides listed below for the individual extensions and the
 |  generate [ http://web.uvic.ca/~vmi/laceTools/Inkscape1/inkscape1.html pair traversal ] diagrams
 |-
 |}
-
-For more extensions consult InkScape's [http://wiki.inkscape.org/wiki/index.php/Extension_repository repository page].
 
 
 = Install the extensions =
