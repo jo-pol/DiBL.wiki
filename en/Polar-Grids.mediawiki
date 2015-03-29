@@ -1,7 +1,7 @@
 Polar grids generate patterns of dots that are more dense near the middle of the circle and less dense near the outer edge. Usually the diameter of the concentric circles increases at a constant rate. This InkScape extension generates a grid with a constant angle: the diameter increases in proportion to the distance between dots along each circle.
 
 = Basic Usage =
-Once the extensions are properly <a href="../Install-Inkscape-Extensions">install</a>ed,
+Once the extensions are properly <a href="https://github.com/jo-pol/DiBL/wiki/Install-Inkscape-Extensions">install</a>ed,
 you can select polar grids from the menu:
 
 [https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/polar-menu.png [[https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/polar-menu.png]]] 
