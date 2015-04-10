@@ -1,5 +1,3 @@
-''Note that this guideline was written for [https://code.google.com/p/dibl GoogleCode], it needs adjustments for github.''
-
 = Requirements =
 
 A development environment requires a Git client and a Maven client, standalone and/or integrated in an IDE. Some subprojects require Java-6''+'', the inkscape sub project requires an installed Inkscape instance.
@@ -21,8 +19,11 @@ The following scenarios are intended for Eclipse users new to Git and/or Maven.
 
 The online git book is a good reference, note the [http://git-scm.com/book/en/v2/GitHub-Contributing-to-a-Project GitHub] section.
 
-Within eclipse the [http://wiki.eclipse.org/EGit/User_Guide#Adding_a_Remote_Configuration staging view] is your friend to manage your commits. To get started just paste URL of your public fork into this view. The history view has "all branches" by default switched off, might want to switch it on.
+Within eclipse the [http://wiki.eclipse.org/EGit/User_Guide#Adding_a_Remote_Configuration staging view] and the history view in the git perspective are your friend to manage your commits. To get started just paste URL of your public fork into the staging view. The history view has "all branches" by default switched off, you might want to switch it on.
 
+The screenshot below shows the desired result. 
+
+[[https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/git-repo-view.png]]
 
 == Maven ==
 
@@ -31,14 +32,6 @@ The git scenario describes how to obtain a local folder `dibl` containing the fo
 * File menu - maven - [http://stackoverflow.com/questions/7711248/importing-an-existing-maven-project-into-eclipse existing maven project] - browse to the local dibl folder 
 * Check the projects you are interested in
 * Build the projects with the master build (its starts with the sub projects that create zip/tar.gz files to install) or build each project one by one. Anyway:  right click an imported project - run as - [http://books.sonatype.com/m2eclipse-book/reference/figs/web/running_run-menu.png maven build...] -  fill in the [http://books.sonatype.com/m2eclipse-book/reference/figs/web/running_run-config.png goals] "clean install". Or use the command "`mvn clean install`".
-
-
-== Desired results ==
-
-The screenshot below shows the desired result. 
-
-[[https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/git-repo-view.png]]
-
 
 = JUnit tests =
 
