@@ -2,9 +2,6 @@
 
 A development environment requires a Git client and a Maven client, standalone and/or integrated in an IDE. Some subprojects require Java-6''+'', the inkscape sub project requires an installed Inkscape instance.
 
-DiBL uses the [http://git-scm.com/book/ch5-1.html#Integration-Manager-Workflow integration manager workflow] for version control, you can create your public clone [http://code.google.com/p/dibl/source/clones here] or [http://code.google.com/p/dibl/source/checkout somewhere else].
-
-
 = Eclipse =
 
 Eclipse is just one of the IDE's you can use. 
@@ -21,7 +18,7 @@ The online git book is a good reference, note the section on the[http://git-scm.
 
 Within eclipse the [http://wiki.eclipse.org/EGit/User_Guide#Adding_a_Remote_Configuration staging view] and the history view in the git perspective are your friend to manage your commits. Make sure to have an alternative to untangle eclipse occasionally.
 
-As a shortcut to get your local clone, just paste URL of your public fork into the staging view. The history view has "all branches" by default switched off, you might want to switch it on.
+As a shortcut to get your local clone, just paste the URL of your public fork into the staging view. The history view has "all branches" by default switched off, you might want to switch it on.
 
 The screenshot below shows the desired result. 
 
