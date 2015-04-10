@@ -19,7 +19,9 @@ The following scenarios are intended for Eclipse users new to Git and/or Maven.
 
 == Git ==
 
-What more to tell than what is in the [http://git-scm.com/book/en/v2/GitHub-Contributing-to-a-Project online book]?
+The online git book is a good reference, note the [http://git-scm.com/book/en/v2/GitHub-Contributing-to-a-Project GitHub] section.
+
+Within eclipse the [http://wiki.eclipse.org/EGit/User_Guide#Adding_a_Remote_Configuration staging view] is your friend to manage your commits. To get started just paste URL of your public fork into this view. The history view has "all branches" by default switched off, might want to switch it on.
 
 
 == Maven ==
