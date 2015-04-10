@@ -17,9 +17,11 @@ The following scenarios are intended for Eclipse users new to Git and/or Maven.
 
 == Git ==
 
-The online git book is a good reference, note the [http://git-scm.com/book/en/v2/GitHub-Contributing-to-a-Project GitHub] section.
+The online git book is a good reference, note the section on the[http://git-scm.com/book/en/v2/GitHub-Contributing-to-a-Project GitHub workflow].
 
-Within eclipse the [http://wiki.eclipse.org/EGit/User_Guide#Adding_a_Remote_Configuration staging view] and the history view in the git perspective are your friend to manage your commits. To get started just paste URL of your public fork into the staging view. The history view has "all branches" by default switched off, you might want to switch it on.
+Within eclipse the [http://wiki.eclipse.org/EGit/User_Guide#Adding_a_Remote_Configuration staging view] and the history view in the git perspective are your friend to manage your commits. Make sure to have an alternative to untangle eclipse occasionally.
+
+As a shortcut to get your local clone, just paste URL of your public fork into the staging view. The history view has "all branches" by default switched off, you might want to switch it on.
 
 The screenshot below shows the desired result. 
 
@@ -39,7 +41,7 @@ Many test are not much more than smoke tests if just executed. Visually examine 
 
 = Directory structure (assembly) =
 
-The directory structure of the subprojects look like but don't yet exactly match the suggested 
+The directory structure of the sub-projects look like but don't yet exactly match the suggested 
 [http://maven.apache.org/guides/introduction/introduction-to-the-standard-directory-layout.html standard structure]. 
 
 Note that some of the projects have a folder src/main/assembly.
