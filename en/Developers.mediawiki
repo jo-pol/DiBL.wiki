@@ -27,7 +27,7 @@ The screenshot below shows the desired result.
 
 == Maven ==
 
-The git scenario describes how to obtain a local folder `dibl` containing the folders `.git` and `src` and the files `.gitignore` and `pom.xml`. The dibl project should not yet be in the project explorer. If it got there as a side effect of another cloning scenario, you might have to remove from the project explorer it and import it properly:
+Following the advise above, the dibl project should not yet be in the project explorer. If it got there as a side effect of another cloning scenario, you might have to remove from the project explorer and import it properly:
 
 * File menu - maven - [http://stackoverflow.com/questions/7711248/importing-an-existing-maven-project-into-eclipse existing maven project] - browse to the local dibl folder 
 * Check the projects you are interested in
