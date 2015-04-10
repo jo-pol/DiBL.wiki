@@ -19,13 +19,7 @@ The following scenarios are intended for Eclipse users new to Git and/or Maven.
 
 == Git ==
 
-* Right click in the "git repositories" view and [http://wiki.eclipse.org/EGit/User_Guide#Adding_a_Repository_using_Copy_and_Paste paste] the URL of your public clone
-* It will show up as the "origin" repository
-* [http://wiki.eclipse.org/EGit/User_Guide#Adding_a_Remote_Configuration Add] the primary project with remote name "blessed" and URL http://code.google.com/p/dibl/
-* You might want to add a password to the repositories
-* The [http://wiki.eclipse.org/EGit/User_Guide#Adding_a_Remote_Configuration staging view] is your friend to manage your commits.
-
-[http://code.google.com/p/dibl/feeds Stay posted] on changes in the project, fetch/pull/merge these changes from "blessed/master" before issuing a request to pull your changes back into the project.
+What more to tell than what is in the [http://git-scm.com/book/en/v2/GitHub-Contributing-to-a-Project online book]?
 
 
 == Maven ==
