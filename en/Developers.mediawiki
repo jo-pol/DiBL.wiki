@@ -64,11 +64,10 @@ Suggestion for files related to a specific extension: repeat the extension name 
 
 * remove -SNAPSHOT from the project version in the pom file
 * build the project
-* copy the zip / tar.gz to the git repository<nowiki>*</nowiki> of code.google.com/p/dibl.download/, move previous versions into the older-versions folder
+* tag the HEAD commit
+* Edit the just tagged [https://github.com/jo-pol/DiBL/releases release] to add the creates zip / tar.gz and short release notes.
 * increase the version number in the pom file and restore the -SNAPSHOT suffix
-* push the changes to the dibl and dibl.download repositories
-
-<nowiki>*</nowiki>: Sadly both github and googlecode terminated their download facilities and the source forge download turned into an ad-trap
+* commit and push the increase version number
 
 = API for dibl-tiles =
 
