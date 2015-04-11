@@ -64,7 +64,7 @@ Suggestion for files related to a specific extension: repeat the extension name 
 
 See [http://stackoverflow.com/questions/12189121/version-numbering-release-mechanics-with-maven-and-github stackoverflow]
 
-Finally edit the tagged [https://github.com/jo-pol/DiBL/releases release] to add the created zip / tar.gz and short release notes.
+Finally edit the tagged [https://github.com/jo-pol/DiBL/releases release] to uploaded the created zip / tar.gz and short release notes.
 
 = API for dibl-tiles =
 
