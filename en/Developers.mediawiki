@@ -2,6 +2,7 @@
 
 A development environment requires a Git client and a Maven client, standalone and/or integrated in an IDE. Some subprojects require Java-6''+'', the inkscape sub project requires an installed Inkscape instance.
 
+
 = Eclipse =
 
 Eclipse is just one of the IDE's you can use. 
@@ -20,6 +21,7 @@ Within eclipse the [http://wiki.eclipse.org/EGit/User_Guide#Adding_a_Remote_Conf
 
 As a shortcut to get your local clone, just paste the URL of your public fork into the staging view. The history view has "all branches" by default switched off, you might want to switch it on.
 
+
 == Maven ==
 
 Following the advise above, the dibl project should not yet be in the project explorer. If it got there as a side effect of another cloning scenario, you might have to remove from the project explorer and import it properly:
@@ -28,9 +30,11 @@ Following the advise above, the dibl project should not yet be in the project ex
 * Check the projects you are interested in, online you can find the projects by typing pom.xml at the [https://github.com/jo-pol/DiBL/find/master finder]
 * Build the projects with the master build (its starts with the sub projects that create zip/tar.gz files to install) or build each project one by one. Anyway:  right click an imported project - run as - [http://books.sonatype.com/m2eclipse-book/reference/figs/web/running_run-menu.png maven build...] -  fill in the [http://books.sonatype.com/m2eclipse-book/reference/figs/web/running_run-config.png goals] "clean install". Or use the command "`mvn clean install`".
 
+
 = JUnit tests =
 
 Many test are not much more than smoke tests if just executed. Visually examine the diagrams produced in the target folders. If they are different from the template, look like a diagram and don't have internal loose ends, they are usually OK.
+
 
 = Directory structure (assembly) =
 
@@ -42,6 +46,13 @@ These folder have a dist.xml file that packages compilation results and the rest
 This xml file may put the version number of the pom file in some of the files.
 So far, the created packages are neither installers nor executables.
 So a wiki page and/or readme file in te package should explain installation and execution.
+
+
+= Publish deliverables =
+
+See [http://stackoverflow.com/questions/12189121/version-numbering-release-mechanics-with-maven-and-github stackoverflow], note that currently each sub-project has its own release numbering.
+
+Finally edit the tagged [https://github.com/jo-pol/DiBL/releases release] to uploaded the created zip / tar.gz and short release notes.
 
 
 = Inkscape extensions =
@@ -56,11 +67,6 @@ A change in a .inx file requires a restart of Inkscape, to test a change in a .p
 
 Suggestion for files related to a specific extension: repeat the extension name in the assembly/dist tree. 
 
-= Publish deliverables =
-
-See [http://stackoverflow.com/questions/12189121/version-numbering-release-mechanics-with-maven-and-github stackoverflow], note that currently each sub-project has its own release numbering.
-
-Finally edit the tagged [https://github.com/jo-pol/DiBL/releases release] to uploaded the created zip / tar.gz and short release notes.
 
 = API for dibl-tiles =
 
