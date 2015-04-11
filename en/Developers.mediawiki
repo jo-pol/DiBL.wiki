@@ -62,23 +62,20 @@ Suggestion for files related to a specific extension: repeat the extension name 
 
 = Publish deliverables =
 
-* remove -SNAPSHOT from the project version in the pom file
-* build the project
-* tag the HEAD commit
-* Edit the just tagged [https://github.com/jo-pol/DiBL/releases release] to add the creates zip / tar.gz and short release notes.
-* increase the version number in the pom file and restore the -SNAPSHOT suffix
-* commit and push the increase version number
+See [http://stackoverflow.com/questions/12189121/version-numbering-release-mechanics-with-maven-and-github stackoverflow]
+
+Finally edit the tagged [https://github.com/jo-pol/DiBL/releases release] to add the created zip / tar.gz and short release notes.
 
 = API for dibl-tiles =
 
-The API is the heart of the main class in the sub project dibl-tiles. It is also demonstrated with 
+The API shown below is the heart of the main class in the sub project dibl-tiles. It is also demonstrated with 
 [http://code.google.com/p/dibl/source/browse/standalone/tiles/dibl-tiles/src/test/java/dibl/ApiTest.java tests]. 
 The idea in short is:
 <pre>
 new TemplateDoc(inputStream).replaceBoth(stitches, tuples).write(outputStream);
 </pre>
 But you can also replace just the stitches, replacing just  
-[InputFiles#Nodes_/_Tuples tuples]
+[Input-Files#Nodes__Tuples tuples]
 is not implemented.
 A node in a diagram is only 
 [http://code.google.com/p/dibl/wiki/Annotations?ts=1383847690&updated=Annotations#Replacing replaced] 
