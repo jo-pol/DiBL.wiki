@@ -25,7 +25,7 @@ As a shortcut to get your local clone, just paste the URL of your public fork in
 Following the advise above, the dibl project should not yet be in the project explorer. If it got there as a side effect of another cloning scenario, you might have to remove from the project explorer and import it properly:
 
 * File menu - maven - [http://stackoverflow.com/questions/7711248/importing-an-existing-maven-project-into-eclipse existing maven project] - browse to the local dibl folder 
-* Check the projects you are interested in
+* Check the projects you are interested in, online you can find the projects by typing pom.xml at the [https://github.com/jo-pol/DiBL/find/master finder]
 * Build the projects with the master build (its starts with the sub projects that create zip/tar.gz files to install) or build each project one by one. Anyway:  right click an imported project - run as - [http://books.sonatype.com/m2eclipse-book/reference/figs/web/running_run-menu.png maven build...] -  fill in the [http://books.sonatype.com/m2eclipse-book/reference/figs/web/running_run-config.png goals] "clean install". Or use the command "`mvn clean install`".
 
 = JUnit tests =
