@@ -58,7 +58,7 @@ Suggestion for files related to a specific extension: repeat the extension name 
 
 = Publish deliverables =
 
-See [http://stackoverflow.com/questions/12189121/version-numbering-release-mechanics-with-maven-and-github stackoverflow]
+See [http://stackoverflow.com/questions/12189121/version-numbering-release-mechanics-with-maven-and-github stackoverflow], note that currently each sub-project has its own release numbering.
 
 Finally edit the tagged [https://github.com/jo-pol/DiBL/releases release] to uploaded the created zip / tar.gz and short release notes.
 
