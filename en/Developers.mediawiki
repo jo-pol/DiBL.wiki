@@ -15,7 +15,7 @@ The following scenarios are intended for Eclipse users new to Git and/or Maven.
 
 == Git ==
 
-The online git book is a good reference, note the section on the [http://git-scm.com/book/en/v2/GitHub-Contributing-to-a-Project GitHub workflow].
+The online git book is a good reference, note the section on the [http://git-scm.com/book/en/v2/GitHub-Contributing-to-a-Project GitHub workflow] and its [https://julien.danjou.info/blog/2013/rant-about-github-pull-request-workflow-implementation problems]
 
 Within eclipse the [http://wiki.eclipse.org/EGit/User_Guide#Adding_a_Remote_Configuration staging view] and the history view in the git perspective are your friend to manage your commits and branches. Occasionally you may need an alternative to untangle eclipse.
 
