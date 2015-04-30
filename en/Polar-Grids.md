@@ -1,0 +1,89 @@
+Polar grids generate patterns of dots that are more dense near the middle of the circle and less dense near the outer edge.
+The diameter of the concentric circles in common polar grids increases at a constant rate,
+causing [inconsistent] shapes of high stitches: high at the inside and wide at the outside,
+or the other way around depending on your point of view.
+This InkScape extension generates grids with a consistent shape of the stitches:
+the diameter of the circles increases in proportion with the distance between dots along each circle.
+
+[inconsistent]: http://gwydir.demon.co.uk/jo/lace/blankhole.htm#grid2
+
+# Basic Usage
+Once the extensions are properly <a href="https://github.com/jo-pol/DiBL/wiki/Install-Inkscape-Extensions">install</a>ed,
+you can select polar grids from the menu:
+
+![https://cdn.rawgit.com/wiki/jo-pol/DiBL/polar-images/menu.png](https://cdn.rawgit.com/wiki/jo-pol/DiBL/polar-images/menu.png)
+![https://cdn.rawgit.com/wiki/jo-pol/DiBL/polar-images/fan.png](https://cdn.rawgit.com/wiki/jo-pol/DiBL/polar-images/fan.png)
+
+A dialog allows to configure the grid.
+Keep reports in mind to choose the desired number of dots. 
+For fans shown as an example that would be three as shown by the red dots.
+
+# Advanced Usage
+
+The generated dots are grouped per circle.
+The properties of such a group has a label that starts with the distance between pins.
+This value varies per circle but should match more or less the desired
+[thread size](http://bobbin-lace.wikispaces.com/Thread+width+and+pattern+size).
+
+Want just a section of the grid? First select all circles of dots and ungroup, then you can select and delete what you want.
+Select the circles with:
+* the [rubber band] selection
+* or the [find] function of InkScape version 0.91: 
+  * search for "mm per dot",
+  * check the radio button for ''attributes'',
+  * under ''options'' uncheck ''all types'' and check ''groups''.
+
+[find]: https://cdn.rawgit.com/wiki/jo-pol/DiBL/polar-images/find.png
+[rubber band]: http://tavmjong.free.fr/INKSCAPE/MANUAL/html/Glossary.html#rubberband
+
+# Merge grids
+
+The [math] is an approximation, so you might see tiny inaccuracies.
+
+[math]: https://github.com/jo-pol/DiBL/pull/5/files#diff-326bb6c119212f45e228f5e0516187e3
+
+For a grid with a 90° angle, you can merge two grids with 45°. 
+Generate the same grid twice, the second time with a slightly smaller outer diameter.
+The diameter of the second circle from the outside is the new outer diameter.
+The screenshot uses different colors to show the effect.
+
+Click the screenshot to zoom in.  
+![https://cdn.rawgit.com/wiki/jo-pol/DiBL/polar-images/90degrees.png](https://cdn.rawgit.com/wiki/jo-pol/DiBL/polar-images/90degrees.png)
+
+For a honeycomb grid you can cover one grid, with a similar one in white.
+We have at least two variants:
+*  both 30° and divide the number of dots by two for the second grid
+*  first 60°, second 30° and divide the number of dots by three
+![https://cdn.rawgit.com/wiki/jo-pol/DiBL/polar-images/honeycomb.png](https://cdn.rawgit.com/wiki/jo-pol/DiBL/polar-images/honeycomb.png)
+
+# Concentric grids
+
+Seamless multiple concentric grids needs more explanation.
+The inner diameter is not an exact value,
+therefore you should start with generating the outer grid.
+The screenshot has the second inner circle of red dots selected.
+The dialog on the right shows the properties of the group.
+The status line at the bottom shows the number of dots on the circle, 
+annotated with a red circle.
+The diameter of the selected circle of red dots
+(annotated with a red circle at the right of the screen shot)
+is used as outer diameter 
+(annotated with a red circle at the left of the screen shot) 
+for the green grid with less dots per circle.
+![https://cdn.rawgit.com/wiki/jo-pol/DiBL/polar-images/example.png](https://cdn.rawgit.com/wiki/jo-pol/DiBL/polar-images/example.png)
+
+The ratio of dots between the green and red grid in the example is 2:3.
+This difference could for example be bridged with asymmetrical spiders,
+in this case four legs on the inside, six on the outside.
+
+![https://cdn.rawgit.com/wiki/jo-pol/DiBL/polar-images/asym-spider.svg](https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/polar-asym-spider.png)
+
+
+# Java based versions
+
+This Java/SVG based [proof of concept] is a stripped version of the stand alone Java based version
+in the [BobbinWork] project, the interface of this [old] generator might be challenging.
+
+[proof of concept]: https://github.com/jo-pol/DiBL/tree/master/standalone/grids/dibl-polar
+[BobbinWork]: https://github.com/jo-pol/bobbinwork
+[old]: http://web.archive.org/web/*/https://bobbinwork.googlecode.com/files/bwpGrid-rel-2.0.115.jar
