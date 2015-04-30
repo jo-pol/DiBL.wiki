@@ -18,9 +18,12 @@ Once the extensions are properly [installed], you can select polar grids from th
 # Repeats 
 
 Keep repeats in mind to choose the desired number of dots. 
-For fans shown as an example that would be three as shown by the red dots.
+For the fans shown below the number of dots should be a multitude of three as indicated by the red dots.
+The style of grids however may also have a repeat as indicated by the selected grid pattern.
 
 ![https://cdn.rawgit.com/wiki/jo-pol/DiBL/polar-images/fan.png](https://cdn.rawgit.com/wiki/jo-pol/DiBL/polar-images/fan.png)
+
+![https://cdn.rawgit.com/wiki/jo-pol/DiBL/polar-images/repeats.png](https://cdn.rawgit.com/wiki/jo-pol/DiBL/polar-images/repeats.png)
 
 
 # Advanced Usage
