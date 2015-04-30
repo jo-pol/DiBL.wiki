@@ -76,7 +76,7 @@ The ratio of dots between the green and red grid in the example is 2:3.
 This difference could for example be bridged with asymmetrical spiders,
 in this case four legs on the inside, six on the outside.
 
-![https://cdn.rawgit.com/wiki/jo-pol/DiBL/polar-images/asym-spider.svg](https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/polar-asym-spider.png)
+![https://cdn.rawgit.com/wiki/jo-pol/DiBL/polar-images/asym-spider.png](https://cdn.rawgit.com/wiki/jo-pol/DiBL/polar-images/asym-spider.svg)
 
 
 # Java based versions
