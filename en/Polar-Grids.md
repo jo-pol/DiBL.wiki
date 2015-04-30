@@ -17,6 +17,7 @@ Within the choice list of grid patterns, a tiny [cheat sheet]
 helps to prevent irregular or weird results.
 Note that traditional Binche snow flakes require an angle of 60 degrees.
 
+[cheat sheet]: https://cdn.rawgit.com/wiki/jo-pol/DiBL/polar-images/cheatsheet.png
 [installed]: https://github.com/jo-pol/DiBL/wiki/Install-Inkscape-Extensions
 ![https://cdn.rawgit.com/wiki/jo-pol/DiBL/polar-images/menu.png](https://cdn.rawgit.com/wiki/jo-pol/DiBL/polar-images/menu.png)
 
