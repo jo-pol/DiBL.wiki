@@ -7,16 +7,21 @@ the diameter of the circles increases in proportion with the distance between do
 
 [inconsistent]: http://gwydir.demon.co.uk/jo/lace/blankhole.htm#grid2
 
-# Basic Usage
-Once the extensions are properly <a href="https://github.com/jo-pol/DiBL/wiki/Install-Inkscape-Extensions">install</a>ed,
-you can select polar grids from the menu:
 
+# Basic Usage
+Once the extensions are properly [installed], you can select polar grids from the menu. A dialog allows to configure the grid.
+
+[installed]: https://github.com/jo-pol/DiBL/wiki/Install-Inkscape-Extensions
 ![https://cdn.rawgit.com/wiki/jo-pol/DiBL/polar-images/menu.png](https://cdn.rawgit.com/wiki/jo-pol/DiBL/polar-images/menu.png)
+
+
+# Repeats 
+
+Keep repeats in mind to choose the desired number of dots. 
+For fans shown as an example that would be three as shown by the red dots.
+
 ![https://cdn.rawgit.com/wiki/jo-pol/DiBL/polar-images/fan.png](https://cdn.rawgit.com/wiki/jo-pol/DiBL/polar-images/fan.png)
 
-A dialog allows to configure the grid.
-Keep reports in mind to choose the desired number of dots. 
-For fans shown as an example that would be three as shown by the red dots.
 
 # Advanced Usage
 
@@ -35,6 +40,7 @@ Select the circles with:
 
 [find]: https://cdn.rawgit.com/wiki/jo-pol/DiBL/polar-images/find.png
 [rubber band]: http://tavmjong.free.fr/INKSCAPE/MANUAL/html/Glossary.html#rubberband
+
 
 # Merge grids
 
@@ -55,6 +61,7 @@ We have at least two variants:
 *  both 30° and divide the number of dots by two for the second grid
 *  first 60°, second 30° and divide the number of dots by three
 ![https://cdn.rawgit.com/wiki/jo-pol/DiBL/polar-images/honeycomb.png](https://cdn.rawgit.com/wiki/jo-pol/DiBL/polar-images/honeycomb.png)
+
 
 # Concentric grids
 
