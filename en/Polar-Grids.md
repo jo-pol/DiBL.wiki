@@ -25,14 +25,14 @@ Note that traditional Binche snow flakes require an angle of 60 degrees.
 # Pin distances
 
 Pin distances should more or less match the [thread size].
-Multiply the desired radius by three and divide the result with the desired distance in mm
-to get an estimation of the required number of dots.
+Multiply the desired radius by three and divide the result with the desired distance
+to get a rough estimation of the required number of dots.
 The value however changes from the inside to the outside.
-The measurement tool of InkScape can tell you any distance you want to know.
+The measurement tool of InkScape (available since release 0.91) can tell you any distance you want to know.
 
 ![https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/pin-distance.png](https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/pin-distance.png)
 
-[thread size](http://bobbin-lace.wikispaces.com/Thread+width+and+pattern+size).
+[thread size]: http://bobbin-lace.wikispaces.com/Thread+width+and+pattern+size
 
 
 # Repeats and number of dots
@@ -56,7 +56,7 @@ then you can select and delete what you want.
 
 Select the circles with:
 * the [rubber band] selection
-* or the [find] function of InkScape version 0.91: 
+* or the [find] function of InkScape release 0.91: 
   * search for "mm per dot",
   * check the radio button for ''attributes'',
   * under ''options'' uncheck ''all types'' and check ''groups''.
@@ -117,7 +117,7 @@ We have at least two variants:
 
 # Java based versions
 
-This Java/SVG based [proof of concept] is a stripped version of the stand alone Java based version
+The Java [proof of concept] in DiBL is a stripped version of the stand alone Java version
 in the [BobbinWork] project, the interface of this [old] generator might be challenging.
 
 [proof of concept]: https://github.com/jo-pol/DiBL/tree/master/standalone/grids/dibl-polar
