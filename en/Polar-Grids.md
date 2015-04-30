@@ -9,17 +9,36 @@ the diameter of the circles increases in proportion with the distance between do
 
 
 # Basic Usage
-Once the extensions are properly [installed], you can select polar grids from the menu. A dialog allows to configure the grid.
+
+Once the extensions are properly [installed],
+you can select polar grids from the menu.
+A dialog allows to configure the grid.
+Within the choice list of grid patterns, a tiny [cheat sheet]
+helps to prevent irregular or weird results.
+Note that traditional Binche snow flakes require an angle of 60 degrees.
 
 [installed]: https://github.com/jo-pol/DiBL/wiki/Install-Inkscape-Extensions
 ![https://cdn.rawgit.com/wiki/jo-pol/DiBL/polar-images/menu.png](https://cdn.rawgit.com/wiki/jo-pol/DiBL/polar-images/menu.png)
 
 
+# Pin distances
+
+Pin distances should more or less match the [thread size].
+Multiply the desired radius by three and divide the result with the desired distance in mm
+to get an estimation of the required number of dots.
+The value however changes from the inside to the outside.
+The measurement tool of InkScape can tell you any distance you want to know.
+
+![https://cdn.rawgit.com/wiki/jo-pol/DiBL/polar-images/pin-distance.png](https://cdn.rawgit.com/wiki/jo-pol/DiBL/polar-images/pin-distance.png)
+
+[thread size](http://bobbin-lace.wikispaces.com/Thread+width+and+pattern+size).
+
+
 # Repeats 
 
-Keep repeats in mind to choose the desired number of dots. 
+Keep repeats in mind to choose the number of dots. 
 For the fans shown below the number of dots should be a multitude of three as indicated by the red dots.
-The style of grids however may also have a repeat as indicated by the selected grid pattern.
+The style of grids however may also have a repeat, which is indicated by the selected grid pattern.
 
 ![https://cdn.rawgit.com/wiki/jo-pol/DiBL/polar-images/fan.png](https://cdn.rawgit.com/wiki/jo-pol/DiBL/polar-images/fan.png)
 
@@ -29,11 +48,11 @@ The style of grids however may also have a repeat as indicated by the selected g
 # Advanced Usage
 
 The generated dots are grouped per circle.
-The properties of such a group has a label that starts with the distance between pins.
-This value varies per circle but should match more or less the desired
-[thread size](http://bobbin-lace.wikispaces.com/Thread+width+and+pattern+size).
 
-Want just a section of the grid? First select all circles of dots and ungroup, then you can select and delete what you want.
+Want to keep just a section (a pie) of the grid? 
+First select all circles of dots and ungroup,
+then you can select and delete what you want.
+
 Select the circles with:
 * the [rubber band] selection
 * or the [find] function of InkScape version 0.91: 
@@ -43,6 +62,13 @@ Select the circles with:
 
 [find]: https://cdn.rawgit.com/wiki/jo-pol/DiBL/polar-images/find.png
 [rubber band]: http://tavmjong.free.fr/INKSCAPE/MANUAL/html/Glossary.html#rubberband
+
+Forgotten the specifications of a certai grid?
+The properties of a group of dots has a label with the diameter.
+The number of dots on a circle is shown by the status bar of InkScape.
+
+![https://cdn.rawgit.com/wiki/jo-pol/DiBL/polar-images/properties.png](https://cdn.rawgit.com/wiki/jo-pol/DiBL/polar-images/properties.png)
+
 
 
 # Merge grids
