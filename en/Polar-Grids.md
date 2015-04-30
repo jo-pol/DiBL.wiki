@@ -1,11 +1,11 @@
 Polar grids generate patterns of dots that are more dense near the middle of the circle and less dense near the outer edge.
 The diameter of the concentric circles in common polar grids increases at a constant rate,
-causing [inconsistent] shapes of high stitches: high at the inside and wide at the outside,
-or the other way around depending on your point of view.
+causing inconsistent shapes of high stitches:
+
+![https://cdn.rawgit.com/wiki/jo-pol/DiBL/polar-images/distorted.png](https://cdn.rawgit.com/wiki/jo-pol/DiBL/polar-images/distorted.png)
+
 This InkScape extension generates grids with a consistent shape of the stitches:
 the diameter of the circles increases in proportion with the distance between dots along each circle.
-
-[inconsistent]: http://gwydir.demon.co.uk/jo/lace/blankhole.htm#grid2
 
 
 # Basic Usage
@@ -15,7 +15,7 @@ Once the extensions are properly [installed], you can select polar grids from th
 ![https://cdn.rawgit.com/wiki/jo-pol/DiBL/polar-images/menu.png](https://cdn.rawgit.com/wiki/jo-pol/DiBL/polar-images/menu.png)
 
 
-# Repeats 
+# Repeats and number of dots
 
 Keep repeats in mind to choose the desired number of dots. 
 For the fans shown below the number of dots should be a multitude of three as indicated by the red dots.
