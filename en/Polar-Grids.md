@@ -7,6 +7,8 @@ causing inconsistent shapes of high stitches:
 This InkScape extension generates grids with a consistent shape of the stitches:
 the diameter of the circles increases in proportion with the distance between dots along each circle.
 
+![https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/proportional.png](https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/proportional.png)
+
 
 # Basic Usage
 
