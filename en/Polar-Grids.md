@@ -19,8 +19,8 @@ A dialog allows to configure the grid.
 Within the choice list of grid patterns, a tiny cheat sheet helps to prevent irregular or weird results.
 Note that traditional Binche snow flakes require an angle of 60 degrees.
 
-dialog: ![https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/dialog.png](https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/dialog-thumb.png)
-effects of ignoring the cheat sheet: ![https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/cheatsheet.png](https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/cheatsheet-thumb.png)
+dialog: [![https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/dialog.png](https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/dialog-thumb.png)](https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/dialog.png)
+effects of ignoring the cheat sheet: [![https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/cheatsheet.png](https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/cheatsheet-thumb.png)](https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/cheatsheet.png)
 
 
 # Pin distances
@@ -70,7 +70,7 @@ this label gets lost with ungrouping.
 The number of dots on a circle is shown by the status bar of InkScape.
 
 find dialog: [![](https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/find-thumb.png)](https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/find.png)
-properties: ![https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/properties.png](https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/properties-thumb.png)
+properties: [![https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/properties.png](https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/properties-thumb.png)](https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/properties-thumb.png)
 
 
 # Concentric grids
@@ -88,7 +88,7 @@ in this case four legs on the inside, six on the outside.
 
 # Merge grids
 
-A few examples to merge grids:
+A few examples of merge grids:
 * hexagon + triangle: 60 degrees 120 dots + 30 degrees 80 dots
 * hexagon + triangle: 30 degrees 120 dots + 60 degrees 80 dots
 * diamonds, 30 degrees: 120 dots + 80 dots
