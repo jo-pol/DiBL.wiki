@@ -20,8 +20,8 @@ Note that traditional Binche snow flakes require an angle of 60 degrees.
 [installed]: https://github.com/jo-pol/DiBL/wiki/Install-Inkscape-Extensions
 ![https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/menu.png](https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/menu.png)
 
-![https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/dialog-thumb.png](https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/dialog.png)
-![https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/cheatsheet-thumb.png](https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/cheatsheet.png)
+![https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/dialog.png](https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/dialog-thumb.png)
+![https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/cheatsheet.png](https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/cheatsheet-thumb.png)
 
 
 # Pin distances
@@ -65,7 +65,7 @@ Select the circles with:
 
 [find]: https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/find.png
 [rubber band]: http://tavmjong.free.fr/INKSCAPE/MANUAL/html/Glossary.html#rubberband
-![https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/find-thumb.png](https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/find.png)
+![https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/find.png](https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/find-thumb.png)
 
 Forgotten the specifications of a certai grid?
 The properties of a group of dots has a label with the diameter.
@@ -94,28 +94,17 @@ The ratio of dots between the green and red grid in the example is 2:3.
 This difference could for example be bridged with asymmetrical spiders,
 in this case four legs on the inside, six on the outside.
 
-![https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/asym-spider.png](https://cdn.rawgit.com/wiki/jo-pol/DiBL/polar-images/asym-spider.png)
+![https://cdn.rawgit.com/wiki/jo-pol/DiBL/polar-images/asym-spider.svg](https://cdn.rawgit.com/wiki/jo-pol/DiBL/polar-images/asym-spider.png)
 
 
 # Merge grids
 
+A few examples to merge grids:
+
+![https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/merged.png](https://cdn.rawgit.com/wiki/jo-pol/DiBL/polar-images/merged.png)
+
 The [math] is an approximation, so you might see tiny inaccuracies.
-
 [math]: https://github.com/jo-pol/DiBL/pull/5/files#diff-326bb6c119212f45e228f5e0516187e3
-
-For a grid with a 90° angle, you can merge two grids with 45°. 
-Generate the same grid twice, the second time with a slightly smaller outer diameter.
-The diameter of the second circle from the outside is the new outer diameter.
-The screenshot uses different colors to show the effect.
-
-Click the screenshot to zoom in.  
-![https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/90degrees.png](https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/90degrees.png)
-
-For a honeycomb grid you can cover one grid, with a similar one in white.
-We have at least two variants:
-*  both 30° and divide the number of dots by two for the second grid
-*  first 60°, second 30° and divide the number of dots by three
-![https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/honeycomb.png](https://cdn.rawgit.com/wiki/jo-pol/DiBL/polar-images/honeycomb.png)
 
 
 # Java based versions
