@@ -10,18 +10,17 @@ the diameter of the circles increases in proportion with the distance between do
 
 # Basic Usage
 
-Once the extensions are properly [installed],
-you can select polar grids from the menu.
-A dialog allows to configure the grid.
-Within the choice list of grid patterns, a tiny cheat sheet
-helps to prevent irregular or weird results.
-Note that traditional Binche snow flakes require an angle of 60 degrees.
-
+Once the extensions are properly [installed], you can select polar grids from the menu.
 [installed]: https://github.com/jo-pol/DiBL/wiki/Install-Inkscape-Extensions
+
 ![https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/menu.png](https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/menu.png)
 
-![https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/dialog.png](https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/dialog-thumb.png)
-![https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/cheatsheet.png](https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/cheatsheet-thumb.png)
+A dialog allows to configure the grid.
+Within the choice list of grid patterns, a tiny cheat sheet helps to prevent irregular or weird results.
+Note that traditional Binche snow flakes require an angle of 60 degrees.
+
+dialog: ![https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/dialog.png](https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/dialog-thumb.png)
+effects of ignoring the cheat sheet: ![https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/cheatsheet.png](https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/cheatsheet-thumb.png)
 
 
 # Pin distances
@@ -44,7 +43,6 @@ For the fans shown below the number of dots should be a multitude of three as in
 The style of grids however may also have a repeat, which is indicated by the selected grid pattern.
 
 ![https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/fan.png](https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/fan.png)
-
 ![https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/repeats.png](https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/repeats.png)
 
 
@@ -58,17 +56,17 @@ then you can select and delete what you want.
 
 Select the circles with:
 * the [rubber band] selection
-* or the [find] function of InkScape release 0.91: 
+* or the find function of InkScape release 0.91: 
   * search for "mm per dot",
   * check the radio button for ''attributes'',
   * under ''options'' uncheck ''all types'' and check ''groups''.
 
 [find]: https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/find.png
 [rubber band]: http://tavmjong.free.fr/INKSCAPE/MANUAL/html/Glossary.html#rubberband
-![https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/find.png](https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/find-thumb.png)
+find dialog: ![https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/find.png](https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/find-thumb.png)
 
-Forgotten the specifications of a certai grid?
-The properties of a group of dots has a label with the diameter.
+Forgotten the specifications of a certain grid?
+The properties of a ring of dots has a label with the diameter.
 The number of dots on a circle is shown by the status bar of InkScape.
 
 ![https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/properties.png](https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/properties.png)
@@ -76,25 +74,15 @@ The number of dots on a circle is shown by the status bar of InkScape.
 
 # Concentric grids
 
-Seamless multiple concentric grids needs more explanation.
-The inner diameter is not an exact value,
-therefore you should start with generating the outer grid.
-The screenshot has the second inner circle of red dots selected.
-The dialog on the right shows the properties of the group.
-The status line at the bottom shows the number of dots on the circle, 
-annotated with a red circle.
-The diameter of the selected circle of red dots
-(annotated with a red circle at the right of the screen shot)
-is used as outer diameter 
-(annotated with a red circle at the left of the screen shot) 
-for the green grid with less dots per circle.
-![https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/example.png](https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/example.png)
+A big difference between inner and outer diameters can cause a big difference in pin distances.
+You can overcome this with concentric grids with different numbers of dots.
+Take the diameter of the last or second-last ring as the diameter to align to.
 
 The ratio of dots between the green and red grid in the example is 2:3.
 This difference could for example be bridged with asymmetrical spiders,
 in this case four legs on the inside, six on the outside.
 
-![https://cdn.rawgit.com/wiki/jo-pol/DiBL/polar-images/asym-spider.svg](https://cdn.rawgit.com/wiki/jo-pol/DiBL/polar-images/asym-spider.png)
+![https://cdn.rawgit.com/wiki/jo-pol/DiBL/polar-images/asym-spider.svg](https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/asym-spider.png)
 
 
 # Merge grids
