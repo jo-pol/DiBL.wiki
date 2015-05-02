@@ -11,15 +11,18 @@ the diameter of the circles increases in proportion with the distance between do
 
 
 # Basic Usage
-
 Once the extensions are properly [installed], you can select polar grids from the menu.
 [installed]: https://github.com/jo-pol/DiBL/wiki/Install-Inkscape-Extensions
 
+<img align="right" src="https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/snap.png"/>
 ![https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/menu.png](https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/menu.png)
 
-A dialog allows to configure the grid.
-Within the choice list of grid patterns, a tiny cheat sheet helps to prevent irregular or weird results.
-Note that traditional Binche snow flakes require an angle of 60 degrees.
+A dialog allows to configure the grid. A few notes:
+* Within the choice list of grid patterns, a tiny cheat sheet advises angles and repeat factors.
+* Traditional Binche snow flakes require an angle of 60 degrees.
+* Create the grid in a separate layer to enable locking while drawing the pattern or hide it for printing.
+* Snap cusp nodes to the center of bounding boxes to draw lines from dot to dot.
+* Many dots and/or shallow angles may require a lot of time to compute and render. 
 
 dialog: [![https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/dialog.png](https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/dialog-thumb.png)](https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/dialog.png)
 effects of ignoring the cheat sheet: [![https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/cheatsheet.png](https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/cheatsheet-thumb.png)](https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/cheatsheet.png)
@@ -48,30 +51,15 @@ The style of grids however may also have a repeat, which is indicated by the sel
 ![https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/repeats.png](https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/repeats.png)
 
 
-# Advanced Usage
+# Grouped dots
 
 The generated dots are grouped per circle.
-
-Want to keep just a section (a pie) of the grid? 
-First select all circles of dots and ungroup,
-then you can select and delete what you want.
-
-Select the circles with:
-* the [rubber band] selection
-* or the find function of InkScape release 0.91: 
-  * search for "mm per dot",
-  * check the radio button for ''attributes'',
-  * under ''options'' uncheck ''all types'' and check ''groups''.
-
-[find]: https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/find.png
-[rubber band]: http://tavmjong.free.fr/INKSCAPE/MANUAL/html/Glossary.html#rubberband
-
-Forgotten the specifications of a certain grid?
-The properties of a ring of dots has a label with the diameter,
-this label gets lost with ungrouping.
+The properties of a ring of dots has a label with the diameter.
 The number of dots on a circle is shown by the status bar of InkScape.
+To delete sections of the grid (to keep just a pie or fan)
+you first have to ungroup these circles,
+the label with the diameter will get lost.
 
-find dialog: [![](https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/find-thumb.png)](https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/find.png)
 properties: [![https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/properties.png](https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/properties-thumb.png)](https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/properties-thumb.png)
 
 
