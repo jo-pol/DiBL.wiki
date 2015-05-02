@@ -12,7 +12,7 @@ You can download Inkscape from the following website:
 
 Find the latest [https://github.com/jo-pol/DiBL/releases DiBL inkscape release] and 
 download the dibl-inkscape file that matches your system:
-.zip for windows, .tar.gz for other systems.
+.bin.zip for windows, .bin.tar.gz for other systems.
 Both downloads contain the same set of files: 
 
 {| class="wikitable"
