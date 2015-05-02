@@ -78,22 +78,24 @@ in this case four legs on the inside, six on the outside.
 
 # Merge grids
 
-A few examples of merge grids:
-* hexagon + triangle: 60 degrees 120 dots + 30 degrees 80 dots
-* hexagon + triangle: 30 degrees 120 dots + 60 degrees 80 dots
+Merging grids allows more than the built-in choices of dot-patterns. A few examples:
+* hexagon + triangle: 60 degrees, 120 dots + 30 degrees, 80 dots
+* hexagon + triangle: 30 degrees, 120 dots + 60 degrees, 80 dots
 * diamonds, 30 degrees: 120 dots + 80 dots
+Align the second grid to a second ring for alternating patterns.
 
 The [math] is an approximation, so you might see small inaccuracies with extreme values.
 [math]: https://github.com/jo-pol/DiBL/pull/5/files#diff-326bb6c119212f45e228f5e0516187e3
 
-![https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/merged.png](https://cdn.rawgit.com/wiki/jo-pol/DiBL/polar-images/merged.png)
+![https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/merged.png](https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/merged.png)
 
 
 # Java based versions
 
 The Java [proof of concept] in DiBL is a stripped version of the stand alone Java version
-in the [BobbinWork] project, the interface of this [old] generator might be challenging.
+in the [BobbinWork] project, the interface of this [old generator] might be challenging
+and it provides only the diamond pattern of dots. It served as a blue print for the pyton script.
 
 [proof of concept]: https://github.com/jo-pol/DiBL/tree/master/standalone/grids/dibl-polar
 [BobbinWork]: https://github.com/jo-pol/bobbinwork
-[old]: http://web.archive.org/web/*/https://bobbinwork.googlecode.com/files/bwpGrid-rel-2.0.115.jar
+[old generator]: http://web.archive.org/web/*/https://bobbinwork.googlecode.com/files/bwpGrid-rel-2.0.115.jar
