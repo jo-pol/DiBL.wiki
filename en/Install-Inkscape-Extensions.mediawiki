@@ -7,10 +7,6 @@ It is very similar to Adobe Illustrator.
 You can download Inkscape from the following website: 
 [http://www.inkscape.org/en/download/ www.inkscape.org]
 
-If you are using Mac OS X Mountain Lion (10.8) or higher, you will need to take some 
-[http://wiki.inkscape.org/wiki/index.php/Installing_Inkscape#Installing_on_a_Mac extra steps] 
-in order to make Inkscape work.
-
 
 = Download lace extensions =
 
