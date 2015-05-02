@@ -21,8 +21,10 @@ A dialog allows to configure the grid. A few notes:
 * Within the choice list of grid patterns, a tiny cheat sheet advises angles and repeat factors.
 * Traditional Binche snow flakes require an angle of 60 degrees.
 * Create the grid in a separate layer to enable locking while drawing the pattern or hide it for printing.
-* Snap cusp nodes to the center of bounding boxes to draw lines from dot to dot.
-* Many dots and/or shallow angles may require a lot of time to compute and render. 
+* Many dots, shallow angles and/or a big difference in the diameters
+  may require a lot of time to compute and render. 
+* To connect the dots: switch on snap cusp nodes to the centre of bounding boxes.
+  But of course you can just print the grid and continue with pencil or ink.
 
 dialog: [![https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/dialog.png](https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/dialog-thumb.png)](https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/dialog.png)
 effects of ignoring the cheat sheet: [![https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/cheatsheet.png](https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/cheatsheet-thumb.png)](https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/cheatsheet.png)
@@ -94,7 +96,7 @@ The [math] is an approximation, so you might see small inaccuracies with extreme
 
 The Java [proof of concept] in DiBL is a stripped version of the stand alone Java version
 in the [BobbinWork] project, the interface of this [old generator] might be challenging
-and it provides only the diamond pattern of dots. It served as a blue print for the pyton script.
+and it provides only the diamond pattern of dots. It served as a blue print for the python script.
 
 [proof of concept]: https://github.com/jo-pol/DiBL/tree/master/standalone/grids/dibl-polar
 [BobbinWork]: https://github.com/jo-pol/bobbinwork
