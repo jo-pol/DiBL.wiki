@@ -7,16 +7,12 @@ It is very similar to Adobe Illustrator.
 You can download Inkscape from the following website: 
 [http://www.inkscape.org/en/download/ www.inkscape.org]
 
-If you are using Mac OS X Mountain Lion (10.8) or higher, you will need to take some 
-[http://wiki.inkscape.org/wiki/index.php/Installing_Inkscape#Installing_on_a_Mac extra steps] 
-in order to make Inkscape work.
-
 
 = Download lace extensions =
 
 Find the latest [https://github.com/jo-pol/DiBL/releases DiBL inkscape release] and 
 download the dibl-inkscape file that matches your system:
-.zip for windows, .tar.gz for other systems.
+.bin.zip for windows, .bin.tar.gz for other systems.
 Both downloads contain the same set of files: 
 
 {| class="wikitable"
