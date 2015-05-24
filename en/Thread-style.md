@@ -8,8 +8,9 @@ a diagram or download one of the samples.
 
 ##  Get rid of the background
 
-<a href="https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/base-tile-background.png"
-><img align="right" src="https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/base-tile-background-thumb.png"></a>
+
+<a href="https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/base-tile-background.png"><img align="right" src="https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/base-tile-background-thumb.png" ></a>
+
 Though faint, the background shows how gaps in threads are created:
 a dot sits between thread in the background and the thread in the foreground. 
 Without the background is is easier to select a thread segment in the diagram.
@@ -38,4 +39,4 @@ a segment prepared to paint the rest of the thread green.
 The opened menu shows in the title bar how to get the dialog. 
 You can keep the dialog open while selecting another segment.
 
-![][https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/ColorTiledThread.png]
+<img src="https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/ColorTiledThread.png">
