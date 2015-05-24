@@ -15,7 +15,7 @@ Though faint, the background shows how gaps in threads are created:
 a dot sits between thread in the background and the thread in the foreground. 
 Without the background is is easier to select a thread segment in the diagram.
 
-Use the node tool to select the background and delete it.
+Use the node tool to select the background in the base tile and delete it.
 
 ##  Get rid of the clones and groups
 
@@ -23,10 +23,13 @@ Use the node tool to select the background and delete it.
 
 The generated diagrams makes heavy use of clones and groups, we should get rid of them before we can use the tool.
 Select everything on the page: CTRL-A or _edit - select all_.
-The status bar will show you selected groups, clones and other things.
+The status bar shows the number of selected groups, clones and other things.
 Unlink (SHIFT-ALT-D or _edit - clone - unlink_) and ungroup (SHIFT-CTRL-G or _object - ungroup_)
 until the status bar only shows other things.
 The clutter of bounding boxes shows that each dot and line segment is selected as an individual object.
+
+![](https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/ungroup-toolbar.png)
+
 
 
 # Apply color to the threads
@@ -39,4 +42,5 @@ a segment prepared to paint the rest of the thread green.
 The opened menu shows in the title bar how to get the dialog. 
 You can keep the dialog open while selecting another segment.
 
-<img src="https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/ColorTiledThread.png">
+![](https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/ColorTiledThread.png)
+
