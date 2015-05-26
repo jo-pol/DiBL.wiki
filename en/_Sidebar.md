@@ -1,16 +1,16 @@
-* [web tools]
-* Inkscape Extensions
+[web tools](http://jo-pol.github.io/DiBL/)
+  * [[About polar grids]]
+  
+InkScape Extensions
   * [[ Install | Install Inkscape Extensions ]]
-  * [[polar | Polar Grids ]] / [orthogonal] grids
-  * [[thread style | Edit Diagrams#Apply_color_to_the_threads]]
+  * [[polar | Polar Grids ]] / [regular] grids
+  * [[Thread style]]
   * [grounds]
-[web tools]: http://jo-pol.github.io/DiBL/
 [grounds]: http://web.uvic.ca/~vmi/laceTools/Inkscape1/inkscape1.html
-[orthogonal]: http://web.uvic.ca/~vmi/laceTools/Inkscape1/inkscape1.html
+[regular]: http://web.uvic.ca/~vmi/laceTools/Inkscape1/inkscape1.html
 
-[[Tiled Templates]]
-* [[Install Generators | Install Template Generators]]
-* [[Edit Diagrams]]
+Advanced/experimental articles
+* [[Tiled Templates]]
 * [[Extend palette of stitches | Create New Stitches ]]
 * [[Create New Templates | New Templates]]
 * [[Conventions and Annotations | Annotations ]]
@@ -19,9 +19,9 @@
 [[Background]]
 * Bobbin Lace [[concepts]]
 * [[Draw | Draw Stitches]] thread diagrams stitch by stitch
-* Preliminary [design] thougths
+* Preliminary [design] thoughts
 * [[Tiled templates Compared With Bobbinwork]]
 * [[Why no interleaved patterns? | No Interleaved]]
 * Obsolete [Flanders] generator
-[flanders]: https://cdn.rawgit.com/jo-pol/DiBL/master/web/flanders/original.html
+[Flanders]: https://cdn.rawgit.com/jo-pol/DiBL/master/web/flanders/original.html
 [design]: https://cdn.rawgit.com/wiki/jo-pol/DiBL/BobbinLaceDiagramTemplates.pdf

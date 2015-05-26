@@ -4,10 +4,14 @@ causing inconsistent shapes of high stitches:
 
 ![https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/distorted.png](https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/distorted.png)
 
-This InkScape extension generates grids with a consistent shape of the stitches:
+DiBL generates grids with a consistent shape of the stitches:
 the diameter of the circles increases in proportion with the distance between dots along each circle.
 
 ![https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/proportional.png](https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/proportional.png)
+
+This article is about the InkScape extension, 
+with the [web-based version](http://jo-pol.github.io/DiBL/polar-grids) you gain examples but loose functionality.
+
 
 
 # Basic Usage
