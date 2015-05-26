@@ -95,4 +95,4 @@ you should see a menu called "Bobbin Lace" under the main "Extensions" menu.
 Under the "Bobbin Lace" menu you will see an option for each pair of the installed inx/py files.
 Consult the links listed above per extension for explanations.
 
-[[https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/LaunchInkscapeExtensions.png]]
+[[http://jo-pol.github.io/DiBL/inkscape-plugins.png]]
