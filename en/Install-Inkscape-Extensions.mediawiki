@@ -1,4 +1,4 @@
-This article explains how to add DiBL extensions to an [http://www.inkscape.org/en/download/ installed] version of Inkscape. 
+This article explains how to add DiBL extensions to an installed version of Inkscape. 
 Inkscape is a free, open source drawing tool that runs on Windows, Mac OS X and Linux.
 It is similar to Adobe Illustrator.
 After successful completion of the procedure you should have access to the menu and dialogs shown in the screenshot. The overview of extensions links to the user guides.
@@ -56,11 +56,13 @@ Consult the user guides listed below for the individual extensions. For InkScape
 
 = Install the extensions =
 
-Extract the files from the zip file, 
-put the "input" folder were you can easily reach them, 
-place the inx/py pairs of files in the Inkscape extensions folder.
-Your system may or may not have a special administrator configured. 
+* If not done yet [http://www.inkscape.org/en/download/ download] and install InkScape.
+* Extract the files from the zip file.
+* Put the "input" folder were you can easily reach them.
+* place the inx/py pairs of files in the Inkscape extensions folder.
+
 You need administrators rights to put the inx/py file in the extension folder.
+Your system may or may not have a special administrator configured. 
 Location of the extension folder:
 
 {| class="wikitable"
