@@ -1,11 +1,7 @@
-This article explains how to add the DiBL extensions to an [http://www.inkscape.org/en/download/ installed version] of Inkscape. 
-
-= Introduction =
-
-[http://www.inkscape.org/ Inkscape] is a free, open source drawing tool
-that runs on Windows, Mac OS X and Linux. It is similar to Adobe Illustrator.
-After successful completion of the procedure you should have access to the menu and dialogs shown in the screenshot. Each extension has its own 
-[https://github.com/jo-pol/DiBL/wiki/Install-Inkscape-Extensions#download-lace-extensions user guides].
+This article explains how to add DiBL extensions to an [http://www.inkscape.org/en/download/ installed] version of Inkscape. 
+Inkscape is a free, open source drawing tool that runs on Windows, Mac OS X and Linux.
+It is similar to Adobe Illustrator.
+After successful completion of the procedure you should have access to the menu and dialogs shown in the screenshot. The overview of extensions links to the user guides.
 
 [[http://jo-pol.github.io/DiBL/inkscape-plugins.png]]
 
