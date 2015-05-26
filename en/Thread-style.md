@@ -3,7 +3,7 @@ This page describes one of the DiBL plug-ins that changes the color and/or width
 
 # Preparations
 
-[[Install Inkscape Extensions]] and [generate](http://jo-pol.github.io/DiBL/grounds/)
+Install [InkScape](http://www.inkscape.org/en/download/ ), add the DiBL [extensions](../Install-Inkscape-Extensions) and [generate](http://jo-pol.github.io/DiBL/grounds/)
 a diagram or download one of the samples.
 
 ##  Get rid of the background
@@ -13,7 +13,7 @@ a diagram or download one of the samples.
 
 Though faint, the background shows how gaps in threads are created:
 a dot sits between thread in the background and the thread in the foreground. 
-Without the background is is easier to select a thread segment in the diagram.
+Without the background it is easier to select a thread segment in the diagram.
 
 Use the node tool to select the background in the base tile and delete it.
 
@@ -21,7 +21,7 @@ Use the node tool to select the background in the base tile and delete it.
 
 <img align="right" src="https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/TilesUngrouped.png">
 
-The generated diagrams makes heavy use of clones and groups, we should get rid of them before we can use the tool.
+The generated diagrams makes heavy use of clones and groups, these cause unexpected effects, so get rid of them.
 Select everything on the page: CTRL-A or _edit - select all_.
 The status bar shows the number of selected groups, clones and other things.
 Unlink (SHIFT-ALT-D or _edit - clone - unlink_) and ungroup (SHIFT-CTRL-G or _object - ungroup_)
