@@ -11,7 +11,7 @@ After successful completion of the procedure you should have access to the menu 
 Find the latest [https://github.com/jo-pol/DiBL/releases DiBL inkscape release] and 
 download the dibl-inkscape file that matches your system:
 .bin.zip for windows, .bin.tar.gz for other systems.
-Both downloads contain the same set of files: 
+Both downloads contain the same set of files: a license and per menu item under "bobbin lace" a set of XXX files. 
 
 {| class="wikitable"
 | '''file(s)'''
