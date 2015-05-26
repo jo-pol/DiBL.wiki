@@ -1,11 +1,12 @@
-This page explains how to install the DiBL extensions in InkScape. 
+= Inkscape =
 
-= Install Inkscape =
+[http://www.inkscape.org/ Inkscape] is a free, open source drawing tool
+that runs on Windows, Mac OS X and Linux. It is similar to Adobe Illustrator.
+This article explains how to add the DiBL extensions to an [[http://www.inkscape.org/en/download/ InkScape] installed version] of Inkscape. 
+After successful completion of the procedure you should have access to the menu and dialogs shown in the screenshot. Each extension has its own 
+[https://github.com/jo-pol/DiBL/wiki/Install-Inkscape-Extensions#download-lace-extensions user guides].
 
-Inkscape is a free, open source drawing tool that runs on Windows, Mac OS X and Linux. 
-It is very similar to Adobe Illustrator. 
-You can download Inkscape from the following website: 
-[http://www.inkscape.org/en/download/ www.inkscape.org]
+[[http://jo-pol.github.io/DiBL/inkscape-plugins.png]]
 
 
 = Download lace extensions =
@@ -48,7 +49,7 @@ Consult the user guides listed below for the individual extensions. For InkScape
 | generate [[Polar-Grids | polar]] grids
 |-
 | thread_style  
-| change [[ Edit-Diagrams#Apply_color_to_the_threads | color or width ]] of individual threads
+| change [[Thread-style | color or width ]] of individual threads
 |-
 | ground  
 |  generate [ http://web.uvic.ca/~vmi/laceTools/Inkscape1/inkscape1.html pair traversal ] diagrams
@@ -86,13 +87,3 @@ Mac OS X won't show the folder in the "finder" witout a special trick:
 * right-click "Inkscape"
 * from the pop-up menu select "show contents"
 * drill down to Resources/extensions 
-
-
-= Launch the tools =
-
-When you start Inkscape, if the lace tool extensions are installed correctly 
-you should see a menu called "Bobbin Lace" under the main "Extensions" menu. 
-Under the "Bobbin Lace" menu you will see an option for each pair of the installed inx/py files.
-Consult the links listed above per extension for explanations.
-
-[[http://jo-pol.github.io/DiBL/inkscape-plugins.png]]
