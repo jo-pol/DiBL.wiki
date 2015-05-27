@@ -13,7 +13,7 @@
 # Introduction
 
 This article is about the [web-based polar grids](http://jo-pol.github.io/DiBL/polar-grids).
-With the InkScape plug in version you gain functionality but loose examples.
+With the InkScape plug-in version you gain functionality but loose examples.
 
 Source code: [script](https://github.com/jo-pol/DiBL/tree/master/web/grids/src/main/scala/dibl),
 [page](https://github.com/jo-pol/DiBL/blob/gh-pages/polar-grids/),
