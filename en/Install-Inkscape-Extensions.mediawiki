@@ -57,7 +57,7 @@ Consult the user guides listed below for the individual extensions. For InkScape
 = Install the extensions =
 
 * If not done yet [http://www.inkscape.org/en/download/ download] and install InkScape.
-* Extract the files from the zip file.
+* Extract the files from the zip file with extensions.
 * Put the "input" folder were you can easily reach them.
 * place the inx/py pairs of files in the Inkscape extensions folder.
 
