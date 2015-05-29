@@ -1,18 +1,16 @@
 DiBL relies on conventions and annotations in a template to replace stitches for a new diagram.
+A patchwork of screen-shots illustrates the mechanism.
+
 First of all a stitch can only be replaced with one that has endpoints at the same position. 
 So a cloth stitch (ctc) oriented as an X can't be replaced with a cloth stitch oriented as a K or with a tctc that is larger.
-Thus a '[pile]' is used with all types of stitches with all variations of orientations.
+Thus a '[pile]' is used with different types of stitches with all variations of orientations.
 The base tile clones a selection of stitches from the pile and the base tile in turn is cloned into the full diagram.
 
 [pile]: https://github.com/jo-pol/DiBL/wiki/Create-New-Stitches
 
-The patchwork of screen-shots illustrates how the grounds are generated.
-The required annotations in a template are surrounded with purple rectangles
-and explained after the screen-shot.
-
-On the web form (at the left bottom of the screen-shot) you select
-a template (svg) and matrix (txt) from the input folder of the unzipped files,
-indicated with red lines. The web form has another matrix were you can choose stitches.
+The red lines indicates the web form selecting a template (svg) and matrix (txt)
+from the input folder of the unzipped files.
+The web form has another matrix to select stitches.
 The matrices are surrounded by green boxes.
 The orange circles and rectangles indicate a single cell of these matrices,
 it was changed from `ctpct` in the template into `ct` for the generated diagram.
@@ -27,6 +25,7 @@ This is indicated with the light blue lines.
 
 # Annotations
 
+The required annotations in a template are surrounded with purple rectangles on the screen-shot.
 Annotations define which stitches can be replaced with which. 
 Currently annotations are implemented as XML-attributes `inkscape:label`. 
 These labels appear in the tree view of the XML editor. 
