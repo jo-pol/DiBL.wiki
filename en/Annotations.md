@@ -20,7 +20,7 @@ looks it up in the pile of stitches. The found id becomes the new value
 of the "`xlink:href`" of the corresponding cells in the "`base tile`".
 This is indicated with the light blue lines. 
 
-![](https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/Annotations.png)
+![](https://raw.githubusercontent.com/wiki/jo-pol/DiBL/images/Annotations.png)
 
 
 # Annotations
