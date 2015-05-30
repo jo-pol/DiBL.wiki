@@ -1,7 +1,7 @@
-[tools] on the web
+[DiBL tools] on the web
   * [[About polar grids]]
   * [[About grounds | Tiled Templates]]
-[tools]: http://jo-pol.github.io/DiBL/
+[DiBL tools]: http://jo-pol.github.io/DiBL/
   
 InkScape Extensions
   * [[ Install | Install Inkscape Extensions ]]
@@ -16,13 +16,12 @@ Advanced articles on grounds
 * [[Matrices and tuples | Input Files ]]
 * [[Extend palette of stitches | Create New Stitches ]]
 * [[Create New Templates | New Templates]]
-* [[New approach | Draw Stitches]]
+* [[Dreamed approach | Draw Stitches]]
 
-[[Background]]
+[[General Backgrounds | Background]]
 * Bobbin Lace [[concepts]]
 * Preliminary [design] thoughts
 * [[Tiled templates Compared With Bobbinwork]]
-* [[Why no interleaved patterns? | No Interleaved]]
 * Obsolete [Flanders] generator
 [Flanders]: https://cdn.rawgit.com/jo-pol/DiBL/master/web/flanders/original.html
 [design]: https://cdn.rawgit.com/wiki/jo-pol/DiBL/BobbinLaceDiagramTemplates.pdf
