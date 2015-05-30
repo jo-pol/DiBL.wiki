@@ -167,18 +167,6 @@ nor implement a corresponding algorithm,
 we could create and adjust it manually,
 but still have the buttons to switch between pair and thread view.
 
-== Release frequency ==
-
-The [https://launchpad.net/inkscape/+series timeline] 
-shows about three releases a year up to 2012 and none since 
-might suggest a decline in development. 
-These [http://www.ohloh.net/p/inkscape statistics] 
-a [http://www.inkscape.org/en/develop/next-release/ code chill] 
-which started on the brink of 2013, 
-and the [http://www.bryceharrington.org/wordpress/2014/03/working-towards-inkscape-release-0-91/ reason] 
-for the delay seem reassuring.
-
-
 
 <img src="https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/NodesOnOutlineView.png" align="right">
 

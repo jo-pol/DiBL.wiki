@@ -1,5 +1,7 @@
-[web tools](http://jo-pol.github.io/DiBL/)
+[tools] on the web
   * [[About polar grids]]
+  * [[About grounds | Tiled Templates]]
+[tools]: http://jo-pol.github.io/DiBL/
   
 InkScape Extensions
   * [[ Install | Install Inkscape Extensions ]]
@@ -9,16 +11,15 @@ InkScape Extensions
 [grounds]: http://web.uvic.ca/~vmi/laceTools/Inkscape1/inkscape1.html
 [regular]: http://web.uvic.ca/~vmi/laceTools/Inkscape1/inkscape1.html
 
-Advanced/experimental articles
-* [[Tiled Templates]]
+Advanced articles on grounds
+* [[How the variants are made | Annotations ]]
+* [[Matrices and tuples | Input Files ]]
 * [[Extend palette of stitches | Create New Stitches ]]
 * [[Create New Templates | New Templates]]
-* [[Conventions and Annotations | Annotations ]]
-* [[Matrix in input files | Input Files ]]
+* [[New approach | Draw Stitches]]
 
 [[Background]]
 * Bobbin Lace [[concepts]]
-* [[Draw | Draw Stitches]] thread diagrams stitch by stitch
 * Preliminary [design] thoughts
 * [[Tiled templates Compared With Bobbinwork]]
 * [[Why no interleaved patterns? | No Interleaved]]

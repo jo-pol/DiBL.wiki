@@ -1,6 +1,5 @@
 = SVG templates based on tiles per stitch =
 
-
 Color coded pair diagrams contain all information required to reproduce a piece of lace. 
 But only thread diagrams or the real lace reveal how individual threads run through a section. 
 Subtle changes in stitches may have a minor impact on the texture 
@@ -12,17 +11,6 @@ The concept of pair traversal patterns is introduced by
 [[Veronika Irvine | http://web.uvic.ca/~vmi/]]. Broadening the Palette for Bobbin Lace: A Combinatorial Approach. [[Bridges 2012 | http://www.bridgesmathart.org/]]: Mathematics, Music, Art, Architecture, Culture, pages 191-198. Tessellations Publishing, 2012.
 
 
-== Preview ==
-
-The pages in the delivered web folder demonstrate the possibilities of the currently implemented templates:
-[[diagonal | https://cdn.rawgit.com/jo-pol/DiBL/4209f63/standalone/tiles/dibl-tiles/src/main/assembly/web/tabs.html#tab2 ]]
-/
-[[interleaved | https://cdn.rawgit.com/jo-pol/DiBL/4209f63/standalone/tiles/dibl-tiles/src/main/assembly/web/tabs.html#tab3 ]] 
-traversal patterns and 
-[[Flanders | https://cdn.rawgit.com/jo-pol/DiBL/master/web/flanders/original.html ]] 
-grounds. 
-Your fantasy is the limit of possible templates.
-
 == Project status ==
 
 Each template requires a set of tiles with all subtle variations of stitches.
@@ -33,5 +21,5 @@ for diagonal traversal patterns six color coded stitches and two thread stitches
 More stitches would allow more variations of paths for individual threads through a ground.
 Extending the palete of stitches by hand is quite error prone.
 Implementation of automatically 
-[DrawStitches generated stitches] 
+[[ generated stitches | Draw Stitches ]] 
 might help to complete the palette of stitches to choose from. In theory this code needs to run just once. Therefore a perfect algorithm is not required, once the bulk of the error prone work is done, manual adjustment can improve the aesthetic aspects and correct a few exceptions to the rules.
