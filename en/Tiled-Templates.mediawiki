@@ -20,6 +20,5 @@ for diagonal traversal patterns six color coded stitches and two thread stitches
 
 More stitches would allow more variations of paths for individual threads through a ground.
 Extending the palete of stitches by hand is quite error prone.
-Implementation of automatically 
-[[ generated stitches | Draw Stitches ]] 
+Implementation of automatically [[ generated stitches | Draw Stitches ]] 
 might help to complete the palette of stitches to choose from. In theory this code needs to run just once. Therefore a perfect algorithm is not required, once the bulk of the error prone work is done, manual adjustment can improve the aesthetic aspects and correct a few exceptions to the rules.

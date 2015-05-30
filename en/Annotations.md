@@ -1,5 +1,6 @@
 DiBL relies on conventions and annotations in a template to replace stitches for a new diagram.
-A patchwork of screen-shots illustrates the mechanism.
+A patchwork of screen-shots illustrates the mechanism, at the left bottom sits a section of this 
+[web-page](http://jo-pol.github.io/DiBL/grounds/).
 
 ![](https://raw.githubusercontent.com/wiki/jo-pol/DiBL/images/Annotations.png)
 
@@ -34,29 +35,25 @@ This is indicated with the light blue lines.
 
 # Annotations
 
-The required annotations in a template are surrounded with purple rectangles on the screen-shot.
-Annotations define which stitches can be replaced with which. 
-Currently annotations are implemented as XML-attributes `inkscape:label`. 
+The algorithm needs more information than is normally available in an SVG document.
+Currently these annotations are implemented as XML-attributes `inkscape:label`. 
 These labels appear in the tree view of the XML editor. 
 When selecting an element from the tree, 
 the corresponding element is selected on the canvas and the other way around. 
+The required annotations are surrounded with purple rectangles on the screen-shot.
 
 Stitches to be replaced are direct members of a group annotated with "base tile". 
 Possible replacements are direct members of a group annotated with "pile". 
 The stitches in turn are also annotated. 
 
-## Stitch Annotations
-
-Stitches in the base tile are clones in inkscape terminology or use-elements in SVG terminology. 
-Annotations of these  clones correspond to a cell in the matrix of the text file of a pair traversal pattern. 
+Stitches in the base tile are clones in InkScape terminology or use-elements in SVG terminology. 
+Annotations of these clones correspond to a cell in the matrix. 
 Hence a capital letter for the columns (like the common practice for spreadsheets) and a digit for the row. 
-Though other templates are not related to matrices, 
+Though not all templates are related to matrices, 
 the application needs the same notation of one capital followed by one digit.
 
 Stitches in the pile have annotations with two parts. 
-The first part is an identifier for the type of stitch, 
-such as tc, tcptc, ctc and tctc. 
+The first part is an identifier for the type of stitch, such as tc, tcptc, ctc and tctc. 
 Note that not all of these stitches are available in all templates. 
-The second part matches the orientation, 
-they match the [tuples] in the matrix of a text file.
+The second part matches the orientation, they match the [tuples] in a matrix.
 [tuples]: https://github.com/jo-pol/DiBL/wiki/Input-Files#Nodes__Tuples
