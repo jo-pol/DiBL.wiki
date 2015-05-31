@@ -5,7 +5,7 @@ But only thread diagrams or the real lace reveal how individual threads run thro
 Subtle changes in stitches may have a minor impact on the texture 
 when working with a single type of thread, but may have a mayor impact when working with multiple colors or mutiple thread sizes. 
 
-DiBL-tiles facilitates the study of the flow of threads, replacing stitches in templates that apply certain [[Annotations | conventions]]. [[ Input-files | Matrices]] defining "two-in two-out directed graphs" alias "pair traversal patterns" help to not only replace the types of stitches, but also change their arrangement. 
+Generating ground variations facilitates the study of the flow of threads. Templates with certain [[Annotations | conventions]] are the basis of a generator that replaces stitches. [[ Input-files | Matrices]] defining "two-in two-out directed graphs" alias "pair traversal patterns" help to not only replace the types of stitches, but also change their arrangement. 
 The concept of pair traversal patterns is introduced by
 [[Veronika Irvine | http://web.uvic.ca/~vmi/]]. Broadening the Palette for Bobbin Lace: A Combinatorial Approach. [[Bridges 2012 | http://www.bridgesmathart.org/]]: Mathematics, Music, Art, Architecture, Culture, pages 191-198. Tessellations Publishing, 2012.
 
@@ -13,10 +13,7 @@ The concept of pair traversal patterns is introduced by
 == Project status ==
 
 Each template requires a set of tiles with all subtle variations of stitches.
-Only a limited set is available yet.
-For Flanders grounds only the three traditional stitches for thread diagrams are available,
-for diagonal traversal patterns six color coded stitches and two thread stitches are available and for interleaved patterns only color coded stitches are available.
-
+Only a limited set is available yet as shown by the possible choices in the forms.
 More stitches would allow more variations of paths for individual threads through a ground.
 Extending the palete of stitches by hand is quite error prone.
 Implementation of automatically [[ Draw Stitches | generated stitches ]] 
