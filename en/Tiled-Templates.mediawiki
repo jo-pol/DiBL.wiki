@@ -5,7 +5,7 @@ But only thread diagrams or the real lace reveal how individual threads run thro
 Subtle changes in stitches may have a minor impact on the texture 
 when working with a single type of thread, but may have a mayor impact when working with multiple colors or mutiple thread sizes. 
 
-DiBL-tiles facilitates the study of the flow of threads, replacing stitches in templates that apply certain [[Annotations | conventions and annotations]]. Matrices defining "two-in two-out directed graphs" alias "pair traversal patterns" help to not only replace the types of stitches, but also change their arrangement. 
+DiBL-tiles facilitates the study of the flow of threads, replacing stitches in templates that apply certain [[Annotations | convention]]. [[ Input-files | Matrices]] defining "two-in two-out directed graphs" alias "pair traversal patterns" help to not only replace the types of stitches, but also change their arrangement. 
 The concept of pair traversal patterns is introduced by
 [[Veronika Irvine | http://web.uvic.ca/~vmi/]]. Broadening the Palette for Bobbin Lace: A Combinatorial Approach. [[Bridges 2012 | http://www.bridgesmathart.org/]]: Mathematics, Music, Art, Architecture, Culture, pages 191-198. Tessellations Publishing, 2012.
 
