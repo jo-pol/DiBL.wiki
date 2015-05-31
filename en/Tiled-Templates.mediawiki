@@ -13,7 +13,7 @@ The concept of pair traversal patterns is introduced by
 == Project status ==
 
 Each template requires a set of tiles with all subtle variations of stitches.
-Only a limited set is available yet as shown by the possible choices in the forms.
+Only a limited set is available yet as shown by the possible choices in the [[ forms | http://jo-pol.github.io/DiBL/grounds/ ]].
 More stitches would allow more variations of paths for individual threads through a ground.
 Extending the palete of stitches by hand is quite error prone.
 Implementation of automatically [[ Draw Stitches | generated stitches ]] 
