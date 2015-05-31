@@ -21,7 +21,7 @@ Advanced articles on grounds
 [[General Backgrounds | Background]]
 * Bobbin Lace [[concepts]]
 * Preliminary [design] thoughts
-* [[Tiled templates Compared With Bobbinwork]]
+* [[DiBL grounds Compared With Bobbinwork | Tiled templates Compared With Bobbinwork ]]
 * Obsolete [Flanders] generator
 [Flanders]: https://cdn.rawgit.com/jo-pol/DiBL/master/web/flanders/original.html
 [design]: https://cdn.rawgit.com/wiki/jo-pol/DiBL/BobbinLaceDiagramTemplates.pdf
