@@ -1,4 +1,4 @@
-<img src="https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/logo-big.png" align="right">
+<img src="http://jo-pol.github.io/DiBL/logo-big.png" align="right">
 
 **DiBL**, a patchwork of sub-projects related to **Di**agrams for **B**obbin **L**ace. 
 
