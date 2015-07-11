@@ -1,4 +1,4 @@
-<img src="https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/logo-big.png" align="right">
+<img src="http://jo-pol.github.io/DiBL/logo-big.png" align="right">
 
 Le logo illustre comment les diagrammes de paires de fils sont transformés dans des diagrammes de fils utilisant des tuiles (pour réaliser des pavages), mais il illustre aussi le patchwork des sous-projets. 
 
