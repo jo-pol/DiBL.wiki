@@ -5,19 +5,20 @@ But only thread diagrams or the real lace reveal how individual threads run thro
 Subtle changes in stitches may have a minor impact on the texture when working with a single type of thread, 
 but may have a mayor impact when working with multiple colors or multiple thread sizes. 
 
-A web [form] allows to select stitches for a template and a graph
-that more or less matches a pair diagram without pins.
+A [web form] allows to select stitches for a specific template and graph[(?)].
 The three components together generate a thread diagram or the corresponding color-coded pair diagram.
 To analyze the flow of threads in a generated ground you can print the generated diagram and trace the threads on paper or download the image and use DiBL's [[thread style]] plug-in for InkScape to do the tracing. 
 
-[form]: http://jo-pol.github.io/DiBL/grounds/
+[web form]: http://jo-pol.github.io/DiBL/grounds/
+[(?)]: http://jo-pol.github.io/DiBL/grounds/teaser.png
 
 <img src="https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/ground-screenshot.png" align="right">
-The top of the form selects a template and graph to create a pattern.
+
+The top of the form selects a template and graph number to create a pattern.
 Some templates have more graphs than others and most templates support only a subset of the stitches to choose from.
 Templates may react differently when a not supported stitch is chosen: 
 some show an empty or grey spot, others show a stitch that does not fit in the pattern.
-The left margin of a template shows how the selected stitches map to a diagram.
+The left margin of a template illustrates how the selected stitches map to a diagram.
 
 
 # Under the hood
@@ -46,8 +47,7 @@ _[Bridges 2012]: Mathematics, Music, Art, Architecture, Culture, pages 191-198. 
 
 # Project status
 
-Each template requires a set of tiles with all subtle variations of stitches.
-Extending the palete of stitches by hand is quite error prone.
+So far the stitches in the pile are drawn manually. An error prone and elaborate process, therefore the current limitations to a small set of stitches.
 Implementation of automatically [generated stitches] 
 can help to complete the palette of stitches to choose from. In theory this code needs to run just once. Therefore a perfect algorithm is not required, once the bulk of the error prone work is done, manual adjustment can improve the aesthetic aspects and correct a few exceptions to the rules.
 
