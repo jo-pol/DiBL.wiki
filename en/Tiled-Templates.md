@@ -5,8 +5,8 @@ But only thread diagrams or the real lace reveal how individual threads run thro
 Subtle changes in stitches may have a minor impact on the texture when working with a single type of thread, 
 but may have a mayor impact when working with multiple colors or multiple thread sizes. 
 
-A web [form] allows to select stitches for a template and a graph,
-a graph is a mathematical concept that more or less matches a pair diagram without pins.
+A web [form] allows to select stitches for a template and a graph
+that more or less matches a pair diagram without pins.
 The three components together generate a thread diagram or the corresponding color-coded pair diagram.
 To analyze the flow of threads in a generated ground you can print the generated diagram and trace the threads on paper or download the image and use DiBL's [[thread style]] plug-in for InkScape to do the tracing. 
 
@@ -15,9 +15,9 @@ To analyze the flow of threads in a generated ground you can print the generated
 <img src="https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/ground-screenshot.png" align="right">
 The top of the form selects a template and graph to create a pattern.
 Some templates have more graphs than others and most templates support only a subset of the stitches to choose from.
-Templates may react differently when an not supported stitch is chosen: 
-some show an empty or grey spot, others show a stitch that doe not fit in the pattern.
-The left margin of the templates show how the selected stitches map to a diagram.
+Templates may react differently when a not supported stitch is chosen: 
+some show an empty or grey spot, others show a stitch that does not fit in the pattern.
+The left margin of a template shows how the selected stitches map to a diagram.
 
 
 # Under the hood
