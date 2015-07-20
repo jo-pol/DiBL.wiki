@@ -1,5 +1,5 @@
 DiBL relies on conventions and annotations in a template to replace stitches for a new diagram.
-A patchwork of screen-shots illustrates the mechanism, at the left bottom sits a section of this 
+A patchwork of screen-shots illustrates the mechanism, at the left bottom sits an old version of this 
 [web-page](http://jo-pol.github.io/DiBL/grounds/).
 
 ![](https://raw.githubusercontent.com/wiki/jo-pol/DiBL/images/Annotations.png)
