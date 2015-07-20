@@ -1,4 +1,4 @@
-<h1> Text version of graphs</h1>
+<h1> Matrices and Tuples </h1>
 
 This article discusses some rather technical properties of graphs, also called [http://web.uvic.ca/~vmi/papers/diagonalpatterns.html pair traversal diagrams] and used to create working diagrams. Matrices are machine readable form of graphs. Each matrix element represents a node in a graph.
 
