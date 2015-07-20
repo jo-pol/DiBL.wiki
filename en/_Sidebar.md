@@ -12,11 +12,11 @@ InkScape Extensions
 [regular]: http://web.uvic.ca/~vmi/laceTools/Inkscape1/inkscape1.html
 
 Advanced articles on grounds
-* [[How the variants are made | Annotations ]]
+* [[Template Annotations | Annotations ]]
 * [[Matrices and tuples | Input Files ]]
 * [[Extend palette of stitches | Create New Stitches ]]
 * [[Create New Templates | New Templates]]
-* [[Dreamed approach | Draw Stitches]]
+* [[To be developed | Draw Stitches]]
 
 [[General Backgrounds | Background]]
 * Bobbin Lace [[concepts]]
