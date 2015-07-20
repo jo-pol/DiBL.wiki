@@ -1,10 +1,12 @@
-# Ground variations
+# Diagram generator
 
 Color coded pair diagrams contain all information required to reproduce a piece of lace. 
 But only thread diagrams or the real lace reveal how individual threads run through a section. 
 Subtle changes in stitches may have a minor impact on the texture when working with a single type of thread, 
 but may have a mayor impact when working with multiple colors or multiple thread sizes. 
 
+
+## Overview
 A [web form] allows to select stitches for a specific template and graph[(?)].
 The three components together generate a thread diagram or the corresponding color-coded pair diagram.
 To analyze the flow of threads in a generated ground you can print the generated diagram and trace the threads on paper or download the image and use DiBL's [[thread style]] plug-in for InkScape to do the tracing. 
@@ -12,6 +14,8 @@ To analyze the flow of threads in a generated ground you can print the generated
 [web form]: http://jo-pol.github.io/DiBL/grounds/
 [(?)]: http://jo-pol.github.io/DiBL/grounds/teaser.png
 
+
+## Details
 <img src="https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/ground-screenshot.png" align="right">
 
 The top of the form selects a template and graph number to create a pattern.
@@ -21,7 +25,7 @@ some show an empty or grey spot, others show a stitch that does not fit in the p
 The left margin of a template illustrates how the selected stitches map to a diagram.
 
 
-# Under the hood
+## Under the hood
 
 The "pile" contains the stitches supported by the template with the "legs" in varying directions.
 These stitch variations can be pieced together like jigsaw pieces or [tiles].
@@ -45,7 +49,7 @@ _[Bridges 2012]: Mathematics, Music, Art, Architecture, Culture, pages 191-198. 
 [tiles]: http://jo-pol.github.io/DiBL/logo-big.png
 
 
-# Project status
+## Project status
 
 So far the stitches in the pile are drawn manually. An error prone and elaborate process, therefore the current limitations to a small set of stitches.
 Implementation of automatically [generated stitches] 
