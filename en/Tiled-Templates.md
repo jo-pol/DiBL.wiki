@@ -28,7 +28,7 @@ The left margin of a template illustrates how the selected stitches map to a dia
 ## Under the hood
 
 The "pile" contains the stitches supported by the template with the "legs" in varying directions.
-These stitch variations can be pieced together like jigsaw pieces or [tiles].
+These stitch variations can be pieced together like a jigsaw or set of [tiles].
 The stitches are drawn all on top of one another,
 beyond recognition for humans, but the software can tell them apart.
 For each position in the base tile, the software applies the corresponding selected stitch.
