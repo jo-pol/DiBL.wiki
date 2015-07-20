@@ -1,11 +1,8 @@
-<h1> Text version of pair traversal diagrams </h1>
+<h1> Text version of graphs</h1>
 
-This article discusses some rather technical properties of pair traversal diagrams diagrams as well as thread diagrams.
+This article discusses some rather technical properties of graphs, also called [http://web.uvic.ca/~vmi/papers/diagonalpatterns.html pair traversal diagrams] and used to create working diagrams. Matrices are machine readable form of graphs. Each matrix element represents a node in a graph.
 
-The text input files are machine-friendly versions of the basic 
-[http://web.uvic.ca/~vmi/papers/diagonalpatterns.html pair traversal diagrams]. 
-The first line in a text file specifies the dimensions of a matrix, the next lines are rows of a matrix. 
-Each matrix element represents a node in a pair traversal diagram.
+In the original ofline version of the diagram generator, these graphs were stored one by one in input files. The first line in a text file specifies the dimensions of a matrix, the next lines are rows of a matrix. In the later online version the matrices became oneliners in the script source graphs.scala.
 
 
 == Nodes / Tuples ==
