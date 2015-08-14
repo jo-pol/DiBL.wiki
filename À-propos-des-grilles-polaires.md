@@ -2,7 +2,7 @@
 
 * [Introduction](# Intro)
 * [Imprimer l'aperçu](#PtrAp)
-* Depuis les champs :  
+* [Depuis les champs :](#Depuis)  
     * [Angles](#Ang)  
     * [Diamètres](#Diam)  
     * [Points par anneau](#PtA)  
@@ -19,7 +19,7 @@ Code source : [script](https://github.com/jo-pol/DiBL/tree/master/web/grids/src/
 
 Utilisez la fonction d'impression de l'aperçu de votre navigateur pour sélectionner la page contenant la grille. Imprimez en orientation de page en paysage pour récupérer l'URL complète. Ainsi, vous aurez les informations pour reproduire la grille sur la page.
 
-## Depuis les champs
+## <a name=Depuis></a>Depuis les champs
 
 ### <a name="Ang"></a>Angles
 
