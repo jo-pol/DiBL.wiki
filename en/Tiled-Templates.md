@@ -15,7 +15,7 @@ To analyze the flow of threads in a generated ground you can print the generated
 [(?)]: https://en.wikipedia.org/wiki/Directed_graph
 
 ## Details
-<img src="https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/ground-screenshot.png" align="right">
+<img src="../images/ground-screenshot.png" align="right">
 
 The top of the form selects a template and graph number to create a pattern. The number of graphs varies from template to template.
 
