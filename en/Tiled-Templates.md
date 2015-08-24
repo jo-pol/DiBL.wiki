@@ -17,10 +17,13 @@ To analyze the flow of threads in a generated ground you can print the generated
 ## Details
 <img src="https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/ground-screenshot.png" align="right">
 
-The top of the form selects a template and graph number to create a pattern.
-Some templates have more graphs than others and most templates support only a subset of the stitches to choose from.
+The top of the form selects a template and graph number to create a pattern. The number of graphs varies from template to template.
+
+So far the generator is a proof of concept. Only easy to implement stitches are supported to give an impression of the intentions. The supported sets vary from template to template and are listed in the templates.
 Templates may react differently when a not supported stitch is chosen: 
 some show an empty or grey spot, others show some default stitch.
+Decoding the stitches: `t`=twist, `l`=left twist, `r`=right twist, `c`=cross, `p`=pin.
+
 The left margin of a template contains a legend that illustrates how the selected stitches map to a diagram.
 
 
@@ -46,15 +49,6 @@ _[Bridges 2012]: Mathematics, Music, Art, Architecture, Culture, pages 191-198. 
 [Veronika Irvine]:  http://web.uvic.ca/~vmi/
 [Bridges 2012]: http://web.uvic.ca/~vmi/papers/bridges2012.html
 [tiles]: http://jo-pol.github.io/DiBL/logo-big.png
-
-
-## Stitches
-
-Decoding `tcplr`: t=twist, c=cross, p=pin, l=left twist, r=right twist.
-
-So far the generator is a proof of concept. Only easy to implement stitches are supported to give an impression of the intentions. The available sets vary from template to template.
-
-The asymmetrical stitches with just a left or right twist (in stead of twisting both pairs) are not yet provided in the drop downs of the form as they are only supported by the flanders-thread template. These stitches are not very common in traditional lace. You can select these special stitches for flanders patterns through parameters on a direct page address of the iframe: `&A1=...&B3=...`, see the experimental examples.
 
 
 ## Examples
