@@ -9,11 +9,10 @@ but may have a mayor impact when working with multiple colors or multiple thread
 ## Overview
 A [web form] allows to select stitches for a specific template and graph[(?)].
 The three components together generate a thread diagram or the corresponding color-coded pair diagram.
-To analyze the flow of threads in a generated ground you can print the generated diagram and trace the threads on paper or download the image and use DiBL's [[thread style]] plug-in for InkScape to do the tracing. 
+To analyze the flow of threads in a generated ground you can print the generated thread diagram and trace the threads on paper or download the image and use DiBL's [[thread style]] plug-in for InkScape to do the tracing. 
 
 [web form]: http://jo-pol.github.io/DiBL/grounds/
-[(?)]: http://jo-pol.github.io/DiBL/grounds/teaser.png
-
+[(?)]: https://en.wikipedia.org/wiki/Directed_graph
 
 ## Details
 <img src="https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/ground-screenshot.png" align="right">
@@ -21,8 +20,8 @@ To analyze the flow of threads in a generated ground you can print the generated
 The top of the form selects a template and graph number to create a pattern.
 Some templates have more graphs than others and most templates support only a subset of the stitches to choose from.
 Templates may react differently when a not supported stitch is chosen: 
-some show an empty or grey spot, others show a stitch that does not fit in the pattern.
-The left margin of a template illustrates how the selected stitches map to a diagram.
+some show an empty or grey spot, others show some default stitch.
+The left margin of a template contains a legend that illustrates how the selected stitches map to a diagram.
 
 
 ## Under the hood
@@ -47,6 +46,26 @@ _[Bridges 2012]: Mathematics, Music, Art, Architecture, Culture, pages 191-198. 
 [Veronika Irvine]:  http://web.uvic.ca/~vmi/
 [Bridges 2012]: http://web.uvic.ca/~vmi/papers/bridges2012.html
 [tiles]: http://jo-pol.github.io/DiBL/logo-big.png
+
+
+## Stitches
+
+Decoding `tcplr`: t=twist, c=cross, p=pin, l=left twist, r=right twist.
+
+So far the generator is a proof of concept. Only easy to implement stitches are supported to give an impression of the intentions. The available sets vary from template to template.
+
+The asymmetrical stitches with just a left or right twist (in stead of twisting both pairs) are not yet provided in the drop downs of the form as they are only supported by the flanders-thread template. These stitches are not very common in traditional lace. You can select these special stitches for flanders patterns through parameters on a direct page address of the iframe: `&A1=...&B3=...`, see the experimental examples.
+
+
+## Examples
+![](http://jo-pol.github.io/DiBL/grounds/teaser.gif)
+
+The image above contains a [graph] \(top center), a thread diagram of a [Rose ground] \(top right), experimental thread diagrams for Flanders: [1] \(left top) [2] \(right bottom, both have the same stitches but colors applied to different threads) and samples of actual lace with the Flanders grounds. Note that tension is not applied in the thread diagrams, applying color to the threads not only helps to analyse the flow of threads, but it also helps a trained eye to get near an impression of the texture. For example the straight threads under different angles in the left example stand out after applying colors.
+
+[graph]: http://web.uvic.ca/~vmi/papers/pairtraversal/2x4_12.png
+[Rose ground]: http://jo-pol.github.io/DiBL/grounds/index-dev.html?template=interleaved-2x4-pair&pattern=3&A1=tcptc&B1=tctc&C1=tcptc&D1=tctc&B2=tcptc&D2=tcptc
+[2]: http://jo-pol.github.io/DiBL/grounds/index-dev.html?template=flanders-3x2-thread&pattern=0&A1=rc&A2=lc&A3=ctc&B1=lc&B2=c&B3=ctc
+[1]: http://jo-pol.github.io/DiBL/grounds/index-dev.html?template=flanders-3x2-thread&A1=ctc&A2=tctc&A3=lc&B1=ctc&B2=ctc&B3=cr
 
 
 ## Project status
