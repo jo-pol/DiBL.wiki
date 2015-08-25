@@ -33,4 +33,4 @@ pushing the apply button will paint the whole thread copper.
 The opened menu shows in the title bar how to get the dialog. 
 You can keep the dialog open while selecting another segment.
 
-![](https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/ColorTiledThread.png)
+![](https://raw.githubusercontent.com/wiki/jo-pol/DiBL/images/ColorTiledThread.png)
