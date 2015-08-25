@@ -5,7 +5,7 @@ This page describes one of the DiBL plug-ins that changes the color and/or width
 # Preparations
 
 Install [InkScape](http://www.inkscape.org/en/download/ ), add the DiBL [extensions](../Install-Inkscape-Extensions) and [generate](http://jo-pol.github.io/DiBL/grounds/)
-a diagram. Note that the latest version is not yet packaged in the latest release, but only available through the code files.
+a diagram. Note that the latest version of the extension is not yet packaged in the latest release, but only available through the code files.
 
 
 ##  Get rid of the clones and groups
