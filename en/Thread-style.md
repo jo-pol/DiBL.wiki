@@ -10,7 +10,7 @@ a diagram. Note that the latest version is not yet packaged in the latest releas
 
 ##  Get rid of the clones and groups
 
-<img align="right" src="https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/TilesUngrouped.png">
+<img align="right" src="https://raw.githubusercontent.com/wiki/jo-pol/DiBL/images/TilesUngrouped.png">
 
 The generated diagrams makes heavy use of clones and groups, these cause unexpected effects, so get rid of them.
 Select everything on the page: CTRL-A or _edit - select all_.
@@ -19,7 +19,7 @@ Unlink (SHIFT-ALT-D or _edit - clone - unlink_) and ungroup (SHIFT-CTRL-G or _ob
 until the status bar only shows other things.
 The clutter of bounding boxes shows that each dot and line segment is selected as an individual object.
 
-![](https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/ungroup-toolbar.png)
+![](https://raw.githubusercontent.com/wiki/jo-pol/DiBL/images/ungroup-toolbar.png)
 
 
 
