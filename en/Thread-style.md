@@ -28,9 +28,9 @@ The clutter of bounding boxes shows that each dot and line segment is selected a
 
 In the crowded diagram, selecting a segment of a thread is easier with the node tool (F2), 
 it briefly highlights the segment under the mouse.
-The screen-shot below shows two changed threads and a selected segment, 
+The screen-shot below shows various changed threads and a selected segment, 
 pushing the apply button will paint the whole thread copper.
-The opened menu shows in the title bar how to get the dialog. 
+The opened menu show how to get the dialog. 
 You can keep the dialog open while selecting another segment.
 
 ![](https://raw.githubusercontent.com/wiki/jo-pol/DiBL/images/ColorTiledThread.png)
