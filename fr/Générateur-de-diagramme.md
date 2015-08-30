@@ -4,7 +4,7 @@ Les diagrammes de paires codés en couleur contiennent toutes les informations n
 Une [forme sur le Web](http://jo-pol.github.io/DiBL/grounds/) permet de choisir des points pour un modèle spécifique et un graphe [(?)](http://jo-pol.github.io/DiBL/grounds/teaser.png). Les trois composants produisent ensemble un diagramme de fil ou le diagramme de paires codé en couleurs correspondant. Pour analyser le flux de fils dans un fond généré, vous pouvez imprimer le diagramme produit et tracer les fils sur le papier télécharger ou l'image et utiliser l’extension de [style de fil](https://github.com/jo-pol/DiBL/wiki/Thread-style) de DiBL pour InkScape pour faire le traçage.
 
 ## Détails  
-![](https://camo.githubusercontent.com/d2f6d9e464ebe4bca85fe3d0476a0b8fc3e4d0c9/68747470733a2f2f63646e2e7261776769742e636f6d2f77696b692f6a6f2d706f6c2f4469424c2f696d616765732f67726f756e642d73637265656e73686f742e706e67)
+<img src="https://raw.githubusercontent.com/wiki/jo-pol/DiBL/images/ground-screenshot.png" align="right">
 Le haut de la forme choisit un modèle et un nombre de graphe pour créer un modèle. Quelques modèles ont plus de graphes que d'autres et la plupart des modèles supportent seulement un sous-ensemble de points parmi lesquels choisir. Les modèles peuvent réagir différemment quand un point non supporté est choisi : certains montrent un endroit vide ou gris, d'autres montrent un point qui ne va pas dans le modèle. La marge gauche d'un modèle illustre comment les points choisis dressent la carte dans un diagramme.
 
 ## Sous le capot  
