@@ -1,6 +1,6 @@
 [Outils en ligne](http://jo-pol.github.io/DiBL/)
 * [[À propos des grilles polaires]]
-* [[À propos le générateur de diagramme]]
+* [[À propos le générateur de diagramme | générateur de diagramme]]
 
 Extensions Inkscape
 * [[Installer | Installer les Extensions dans Inkscape ]]

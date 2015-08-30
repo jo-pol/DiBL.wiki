@@ -1,4 +1,3 @@
-# Générateur de diagramme  
 Les diagrammes de paires codés en couleur contiennent toutes les informations nécessaires pour reproduire une pièce de lacet. Mais seulement les diagrammes de fil ou le lacet réel révèlent comment des fils individuels serpentent dans une section. Des changements subtils de points peuvent avoir un impact mineur sur la texture en travaillant avec un seul type de fil, mais ils peuvent avoir un impact important en travaillant avec des couleurs multiples ou des tailles de fil multiples.
 
 ## Aperçu  
