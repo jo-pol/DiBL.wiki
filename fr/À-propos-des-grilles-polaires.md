@@ -13,7 +13,9 @@
 
 Cet article est une page d'aide pour le calcul de [grilles polaires en ligne](http://jo-pol.github.io/DiBL/polar-grids). Avec la version de l'extensions pour Inkscape, vous gagnez en fonctionnalités mais vous perdez les exemples.
 
-Code source : [script](https://github.com/jo-pol/DiBL/tree/master/web/grids/src/main/scala/dibl), [page](https://github.com/jo-pol/DiBL/blob/gh-pages/polar-grids/), voyez également [Hands-on Scala.js](https://lihaoyi.github.io/hands-on-scala-js/#GettingStarted) (le logiciel Scala.js sur le terrain)
+Code source : [script], [page], voyez également [Hands-on Scala.js](https://lihaoyi.github.io/hands-on-scala-js/#GettingStarted) (à propos la langue du script)
+[script]: https://github.com/jo-pol/DiBL/tree/master/web/grids/src/main/scala/dibl
+[page]: https://github.com/jo-pol/DiBL/blob/gh-pages/polar-grids/
 
 ## <a name="PtrAp"></a>Imprimer l'aperçu
 
@@ -23,11 +25,13 @@ Utilisez la fonction d'impression de l'aperçu de votre navigateur pour sélecti
 
 ### <a name="Ang"></a>Angles
 
-Ulrike LöHr spécifie les angles par rapport au sommet d'une pièce de lacet, tandis que cette application applique l'angle au pied de la lisière du napperon. Nous devons donc soustraire 90 degrés des angles d'Ulrike.
+Ulrike Löhr spécifie les angles par rapport au sommet d'une pièce de lacet, tandis que cette application applique l'angle au pied de la lisière du napperon. Nous devons donc soustraire 90 degrés des angles d'Ulrike.
 
 ### <a name="Diam"></a>Diametres
 
-L'unité pour les diamètres est le mm quand il est imprimé à 100 % ou DPI. La taille à l'écran pourrait varier d'un moniteur à l'autre. La valeur intérieure réelle pourrait être plus grande.
+L'unité pour les diamètres est le mm quand il est imprimé à 100 % ou 90 [PPP]. La taille à l'écran pourrait varier d'un moniteur à l'autre. La valeur intérieure réelle pourrait être plus grande.
+
+[PPP]: https://fr.wikipedia.org/wiki/Point_par_pouce
 
 ### <a name="PtA"></a>Points par anneau
 

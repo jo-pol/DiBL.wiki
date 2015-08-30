@@ -15,9 +15,9 @@
 This article is a help page for the [web-based polar grids](http://jo-pol.github.io/DiBL/polar-grids).
 With the InkScape plug-in version you gain functionality but loose examples.
 
-Source code: [script](https://github.com/jo-pol/DiBL/tree/master/web/grids/src/main/scala/dibl),
-[page](https://github.com/jo-pol/DiBL/blob/gh-pages/polar-grids/),
-see also [Hands-on Scala.js](https://lihaoyi.github.io/hands-on-scala-js/#GettingStarted)
+Source code: [script], [page], see also [Hands-on Scala.js](https://lihaoyi.github.io/hands-on-scala-js/#GettingStarted) (the script language)
+[script]: https://github.com/jo-pol/DiBL/tree/master/web/grids/src/main/scala/dibl
+[page]: https://github.com/jo-pol/DiBL/blob/gh-pages/polar-grids/
 
 
 # Print preview
@@ -34,7 +34,9 @@ Ulrike Löhr specifies the angles relative to the top of a patch of lace, while 
 
 ## Diameters
 
-The unit for the diameters is mm when printed at 100% or DPI. The size on screen might vary from monitor to monitor. The actual inner value might be larger.
+The unit for the diameters is mm when printed at 100% or [DPI]. The size on screen might vary from monitor to monitor. The actual inner value might be larger.
+
+[DPI]: https://en.wikipedia.org/wiki/Dots_per_inch
 
 
 ## Dots per ring
