@@ -34,7 +34,7 @@ Ulrike Löhr specifies the angles relative to the top of a patch of lace, while 
 
 ## Diameters
 
-The unit for the diameters is mm when printed at 100% or [DPI]. The size on screen might vary from monitor to monitor. The actual inner value might be larger.
+The unit for the diameters is mm when printed at 100% or 90 [DPI]. The size on screen might vary from monitor to monitor. The actual inner value might be larger.
 
 [DPI]: https://en.wikipedia.org/wiki/Dots_per_inch
 
