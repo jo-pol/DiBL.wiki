@@ -48,11 +48,12 @@ to stitches in pair traversal diagrams to turn thread diagrams into pair diagram
 
 In the [http://web.uvic.ca/~vmi/papers/bridges2012.html old format] 
 the stitches are obvious.  
-In the text files a tuple (a1,…, a8) with the values (1, 0,0,1,0,0,-1,-1) 
+In the [[matrices|https://github.com/jo-pol/DiBL/blob/ad3fd4c3179738cc1c19b733cbd7b6f66e6e9eed/web/grounds/src/main/scala/dibl/Graphs.scala#L144]]
+a tuple (a1,…, a8) with the values (1, 0,0,1,0,0,-1,-1) 
 defines the diagram on the left, 
 the value one is an incoming thread, 
 minus one an outgoing thread. 
-The position of a tuple in the matrix corresponds with the position of a tile in a [[template | https://cdn.rawgit.com/jo-pol/DiBL/4209f63/standalone/tiles/dibl-tiles/src/main/assembly/web/tabs.html#tab2]]. 
+The position of a tuple in the matrix corresponds with the position of a tile in a [[template | http://jo-pol.github.io/DiBL/grounds/]]. 
 
 In the [[new format | http://web.archive.org/web/20140302183334/http://web.uvic.ca/~vmi/laceTools/Inkscape1/inkscape1.html ]] 
 shown as second, two lines are defined per stitch that leave a stitch. 
