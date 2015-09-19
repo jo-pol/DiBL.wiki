@@ -133,9 +133,8 @@ noeud supplémentaire est posé sur un cercle imaginaire autour de
 l'épingle, sur une ligne traversant l'épingle et perpendiculaire à la
 ligne reliant les points terminaux (la figue D).
 
-Une approche pragmatique pour produire les points avec les classes 
-[DiagonalColorCodedTile](https://github.com/jo-pol/DiBL/blob/master/standalone/tiles/dibl-tools/src/main/java/dibl/tools/DiagonalColorCodedTile.java)
-et [InterleavedColorCodedTile](https://github.com/jo-pol/DiBL/blob/master/standalone/tiles/dibl-tools/src/main/java/dibl/tools/InterleavedColorCodedTile.java)
+Une approche pragmatique pour produire les points avec les [classes](https://github.com/jo-pol/DiBL/tree/01c7f915ee1487faf655de78ba3c179094cb3d3d/standalone/tiles/dibl-tools/src/main/java/dibl/tools) 
+DiagonalColorCodedTile et InterleavedColorCodedTile
 est dessinée ci-dessous, vous pouvez examiner les points de
 contrôle avec les coordonnées indiquées avec la
 [variable svg](https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/automated.svg) 
