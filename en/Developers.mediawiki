@@ -6,10 +6,6 @@ A development environment requires a Git client and a Maven client, standalone a
 = Eclipse =
 
 Eclipse is just one of the IDE's you can use. 
-
-Recommended plugin:
-* [http://www.objectaid.com/ ObjectAid] to keep the [http://dibl.googlecode.com/git/standalone/tiles/dibl-tiles/doc/classes.png class diagram] up to date and use it for navigation.
-
 The following scenarios are intended for Eclipse users new to Git and/or Maven.
 
 
@@ -66,23 +62,3 @@ ln -s <git-file> <inkscape-file>
 A change in a .inx file requires a restart of Inkscape, to test a change in a .py file, you can even keep the dialog open.
 
 Suggestion for files related to a specific extension: repeat the extension name in the assembly/dist tree. 
-
-
-= API for dibl-tiles =
-
-The API shown below is the heart of the main class in the sub project dibl-tiles. It is also demonstrated with 
-[http://code.google.com/p/dibl/source/browse/standalone/tiles/dibl-tiles/src/test/java/dibl/ApiTest.java tests]. 
-The idea in short is:
-<pre>
-new TemplateDoc(inputStream).replaceBoth(stitches, tuples).write(outputStream);
-</pre>
-But you can also replace just the stitches, replacing just  
-[https://github.com/jo-pol/DiBL/wiki/Input-Files#Nodes__Tuples tuples]
-is not implemented.
-A node in a diagram is only 
-[http://code.google.com/p/dibl/wiki/Annotations?ts=1383847690&updated=Annotations#Replacing replaced] 
-if the resulting stitch/tuple combination exists as a 
-[http://code.google.com/p/dibl/source/browse/src/test/resources/3x3.svg?r=f2a87122d67b05b3cdeed1803b7cf391575e6aad#955 label]
-in the 
-[http://code.google.com/p/dibl/source/browse/src/test/resources/3x3.svg?r=f2a87122d67b05b3cdeed1803b7cf391575e6aad#947 pile] 
-of stitches. This pile is more or less a stack of tiles as illustrated by the logo of the project.
