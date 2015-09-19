@@ -106,9 +106,8 @@ Move them back to the original position (fig C).
 The additional node sits on a circle around the pin
 on a line through the pin perpendicular to the line through the endpoints (fig D).
 
-The pragmatic approach to generate the stitches with the classes
-[https://github.com/jo-pol/DiBL/blob/master/standalone/tiles/dibl-tools/src/main/java/dibl/tools/DiagonalColorCodedTile.java DiagonalColorCodedTile] and 
-[https://github.com/jo-pol/DiBL/blob/master/standalone/tiles/dibl-tools/src/main/java/dibl/tools/InterleavedColorCodedTile.java InterleavedColorCodedTile] 
+The pragmatic approach to generate the stitches with the [https://github.com/jo-pol/DiBL/tree/01c7f915ee1487faf655de78ba3c179094cb3d3d/standalone/tiles/dibl-tools/src/main/java/dibl/tools classes]
+DiagonalColorCodedTile and InterleavedColorCodedTile
 is sketched below, you can examine the control points with the specified coordinates with the 
 [https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/automated.svg svg variant] 
 in an appropriate editor. 
