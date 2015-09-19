@@ -29,12 +29,12 @@ add or change the attribute <code>inkscape:label</code>, the annotation will app
 = Types of patterns =
 <img align="right" src="https://cdn.rawgit.com/wiki/jo-pol/DiBL/images/FlandersBackground.png"/>
 
-* custom: [https://cdn.rawgit.com/jo-pol/DiBL/standalone/tiles/dibl-tiles/src/main/assembly/input/flanders.svg Flanders]
-* Pair traversal patterns (Delivered with the download and also available [https://github.com/jo-pol/DiBL/tree/master/standalone/tiles/dibl-tiles/src/main/assembly/input/PairTraversal here])
-** diamond style tiles with short [https://github.com/jo-pol/DiBL/wiki/Input-Files#Nodes__Tuples tuples]. 
+* custom: Flanders
+* Pair traversal patterns
+** diamond style tiles with short tuples. 
 ** brick style tiles with long tuples 
-*** diagonal patterns (flipping, rotating and color coded tiles are buggy)
-*** interleaved patterns (currently only composed with color coded tiles)
+*** diagonal patterns
+*** interleaved patterns
 
 == Custom diagrams ==
 
