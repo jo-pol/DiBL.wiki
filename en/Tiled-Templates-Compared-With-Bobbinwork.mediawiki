@@ -1,53 +1,49 @@
 {| class="wikitable"
 |
-| DiBL's [[Tiled Templates]]	 
+| DiBL's [https://github.com/jo-pol/DiBL/wiki/Tiled-Templates Grounds]	 
 | [http://bobbinwork.googlecode.com BobbinWork]	 
 |-
-| Draw new diagrams
-| Drag and drop<sup>1</sup> with widely available<br> and supported applications	 
+| Diagram variations
+| Configure with a web form
 | Manually code XML with requiring calculations of coordinates and angles
 |-
-| Permutations of a pattern
-| All at once
-| One by one
+| Flanders
+| +
+| +
+|-
+| Spiders / Binche <br> snowballs <br> Vierge / bias
+| Requires development of templates<sup>1</sup>
+| +
 |-
 | Stitches available for permutations
-| Currently [NewStitches 2 or 3] depending on type of template
+| Depends on the template, most for flanders thread diagrams
 | Many (such as ctctc, turning stitch, or twist just left or right etc.)
+|-
+| Permutations of a pattern
+| All stitches at once
+| One by one
 |-
 | Delete stitches
 | Threads must be reconnected manually
 | Threads reconnect automatically
 |-
 | Choose colors for threads
-| -
-| +
-|-
-| Pair traversal patterns
-| +
-| -
-|-
-| Flanders
-| +
-| +
-|-
-| Spiders / Binche snowballs<br> [http://bobbinwork.wikispaces.com/quick+start+for+diagrams#A%20quick%20tour%20through%20the%20BobbinWork%20Viewer-Examples Vierge / bias]
-| [NewStitches Not yet]
+| With an [https://github.com/jo-pol/DiBL/wiki/Thread-style InkScape plugin]
 | +
 |-
 | Maintainability
 | High
 | Low
 |-
-| Views
-| Thread, pair, tree<sup>2</sup>
-| Thread, pair, tree ([http://bobbinwork.googlecode.com/svn/wiki/diagrams/snake-cloth-footside.jpg example])
+| Thread/pair/tree views
+| At best only for an original [https://github.com/jo-pol/DiBL/tree/gh-pages/grounds/templates template]<sup>2</sup>
+| + ([http://bobbinwork.googlecode.com/svn/wiki/diagrams/snake-cloth-footside.jpg example])
 |-
 | Multilingual labels in the tree view
 | -
 | +
 |}
 
-1: A diagram needs some [UnderTheHood conventions and annotations] to allow DiBL to create variants by replacing Stitches. The [https://cdn.rawgit.com/jo-pol/DiBL/master/standalone/tiles/dibl-tiles/src/main/assembly/input/flanders.svg Flanders] template is an example of such a diagram.
+1: A diagram needs some [https://github.com/jo-pol/DiBL/wiki/Annotations conventions and annotations] to allow DiBL to create variants by replacing Stitches. The [https://github.com/jo-pol/DiBL/blob/d999e8892674ae4fc8991d4d72d8035c65b425d4/grounds/templates/flanders-3x2-thread.svg Flanders] template is an example of such a diagram.
 
-2: You either have a thread diagram with a tree or a pair diagram with a tree, not the three in one. The tree view needs annotations to show instructions for lace makers. Diagrams generated from pair traversal won't have these annotations, the stitches usually won't be in any working order anyway. Currently the annotations for pair traversals conflict with the requirements to generate variations. When ungrouping and unlinking clones, the annotations are not adjusted automatically, or not properly adjusted.
+2: Templates that offer multiple graphs won't have the stitches in any working order anyway. Furthermore you either have a thread diagram with a tree or a pair diagram with a tree, not the three in one. When ungrouping and unlinking clones, the annotations are not adjusted automatically, or not properly adjusted.
