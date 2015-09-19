@@ -1,27 +1,31 @@
 {| class="wikitable"
 |
 | DiBL's [https://github.com/jo-pol/DiBL/wiki/Tiled-Templates Grounds]	 
-| [http://bobbinwork.googlecode.com BobbinWork]	 
+| [https://github.com/jo-pol/bobbinwork BobbinWork]	 
 |-
-| Diagram variations
-| Configure with a web form
-| Manually code XML with requiring calculations of coordinates and angles
+| Execution environment
+| Modern browser
+| Any operating system
 |-
 | Flanders
 | +
 | +
 |-
 | Spiders / Binche <br> snowballs <br> Vierge / bias
-| Requires development of templates<sup>1</sup>
+| Requires development of new templates
 | +
+|-
+| Other grounds
+| +
+| -
+|-
+| New templates
+| Requires an SVG editor<sup>1</sup>
+| Manually code XML with, requires calculations of coordinates and angles
 |-
 | Stitches available for permutations
 | Depends on the template, most for flanders thread diagrams
 | Many (such as ctctc, turning stitch, or twist just left or right etc.)
-|-
-| Permutations of a pattern
-| All stitches at once
-| One by one
 |-
 | Delete stitches
 | Threads must be reconnected manually
