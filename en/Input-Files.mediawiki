@@ -33,7 +33,7 @@ version use brick tiles.
 
 == Matrix for a diamond tiles mapped on a checkerboard ==
 
-The red rectangle below corresponds with the base tile of a [https://cdn.rawgit.com/jo-pol/DiBL/standalone/tiles/dibl-tiles/src/main/assembly/input/PairTraversal/diamond/3x3.svg thread diagram]. 
+The red rectangle below corresponds with the base tile of a thread diagram. 
 The green diamond corresponds with the tile of a pair traversal pattern alias the matrix of a text file, the green square is a distorted version making the matrix clearer.
 The grey diamonds show other tiles that could be selected from a repeating pattern. 
 The blue arrows show the working orders a lace maker can choose. 
@@ -43,7 +43,7 @@ Flip the undistorted green tile along the X or Y axis, means flip the matrix alo
 
 == Flanders ==
 
-The [https://cdn.rawgit.com/jo-pol/DiBL/standalone/tiles/dibl-tiles/src/main/assembly/input/flanders.svg Flanders] 
+The [https://github.com/jo-pol/DiBL/blob/d999e8892674ae4fc8991d4d72d8035c65b425d4/grounds/templates/flanders-3x2-thread.svg Flanders] 
 template is introduced as a custom diagram. 
 Figure 8 of Veronika Irvine's [http://web.uvic.ca/~vmi/papers/veronika_bridges2012.pdf paper] 
 matches the Flanders alias Torchon Rose ground.
