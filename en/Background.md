@@ -9,5 +9,5 @@ DiBL explores possibilities to use existing technologies with a patchwork of pro
 
 [OO]: https://en.wikipedia.org/wiki/Object-oriented_programming
 [2004-1]: http://www.lokk.nl/kantarchief/KB12004/KB12004.php
-[generator]: https://cdn.rawgit.com/jo-pol/DiBL/master/web/flanders/original.html
-[BobbinWork]: https://bobbinwork.googlecode.com
+[generator]: http://jo-pol.github.io/DiBL/flanders
+[BobbinWork]: https://github.com/jo-pol/bobbinwork
