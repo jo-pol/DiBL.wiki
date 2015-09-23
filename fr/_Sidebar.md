@@ -9,5 +9,3 @@ Articles avancés / expérimentales
 * [[Prolonger la palette des points pour un modèle]]
 * [[Des matrices | Des tuiles et la matrice dans des fichiers de saisie]]
 
-[Flandres (js/gif)]: https://cdn.rawgit.com/jo-pol/DiBL/master/web/flanders/original.html
-
