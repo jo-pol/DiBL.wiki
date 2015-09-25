@@ -1,3 +1,4 @@
+![https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/compared.png](https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/compared.png)
 
 # Table of content
 * [Introduction](#Introduction)

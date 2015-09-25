@@ -1,13 +1,10 @@
 Polar grids generate patterns of dots that are more dense near the middle of the circle and less dense near the outer edge.
 The diameter of the concentric circles in common polar grids increases at a constant rate,
-causing inconsistent shapes of high stitches:
-
-![https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/distorted.png](https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/distorted.png)
-
-DiBL generates grids with a consistent shape of the stitches:
+causing inconsistent shapes of high stitches.
+DiBL generates grids with a consistent shape of the stitches,
 the diameter of the circles increases in proportion with the distance between dots along each circle.
 
-![https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/proportional.png](https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/proportional.png)
+![https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/compared.png](https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/compared.png)
 
 This article is about the InkScape extension, 
 with the [web-based version](http://jo-pol.github.io/DiBL/polar-grids) you gain examples but loose functionality.
