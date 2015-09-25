@@ -1,7 +1,5 @@
-Polar grids generate patterns of dots that are more dense near the middle of the circle and less dense near the outer edge.
-The diameter of the concentric circles in common polar grids increases at a constant rate,
-causing inconsistent shapes of high stitches.
-DiBL generates grids with a consistent shape of the stitches,
+The diameter of the concentric circles in common polar grids increases at a constant rate, as shown on the left.
+DiBL generates grids with a consistent shape of the stitches, 
 the diameter of the circles increases in proportion with the distance between dots along each circle.
 
 ![https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/compared.png](https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/compared.png)
