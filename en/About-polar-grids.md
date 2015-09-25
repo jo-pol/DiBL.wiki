@@ -1,11 +1,11 @@
 # Table of content
-* [Introduction](#Introduction)
-* [Print preview](#Print-preview)
-* [Form fields](#Form-fields)
-  * [Angles](#Angles)
-  * [Diameters](#Diameters)
-  * [Dots per ring](#Dots-per-ring)
-  * [Pattern of dots](#Pattern-of-dots)
+* [Introduction](#introduction)
+* [Print preview](#print-preview)
+* [Form fields](#form-fields)
+  * [Angles](#angles)
+  * [Diameters](#diameters)
+  * [Dots per ring](#dots-per-ring)
+  * [Pattern of dots](#pattern-of-dots)
 * [Vierge](#Vierge)
 
 
