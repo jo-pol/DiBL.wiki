@@ -1,5 +1,3 @@
-![https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/compared.png](https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/compared.png)
-
 # Table of content
 * [Introduction](#Introduction)
 * [Print preview](#Print-preview)
@@ -12,6 +10,10 @@
 
 
 # Introduction
+
+The diameter of the concentric circles in common polar grids increases at a constant rate, as shown on the left. DiBL generates grids with a consistent shape of the stitches as shown on the right.
+
+![https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/compared.png](https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/compared.png)
 
 This article is a help page for the [web-based polar grids](http://jo-pol.github.io/DiBL/polar-grids).
 With the InkScape plug-in version you gain functionality but loose examples.
@@ -42,7 +44,10 @@ The unit for the diameters is mm when printed at 100% or 90 [DPI]. The size on s
 
 ## Dots per ring
 
-A dotPattern may introduce repeat factors. The desired pattern of lace may also introduce repeat factors. The number of dots should be a multitude of the repeat factor(s) to prevent irregularities where the end of the grid or piece of lace meets the the start. The start of the grid is the horizontal axis on the right side.
+A dotPattern may introduce repeat factors. The desired pattern of lace may also introduce repeat factors. The fan example illustrates a repeat factor of three with the red dots. The number of dots should be a multitude of the repeat factor(s) to prevent irregularities where the end of the grid or piece of lace meets the the start. The start of the grid is the horizontal axis on the right side. Keep an eye on that section (illustrated with the red arrows) to get the repeat factor right.
+
+![https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/fan.png](https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/fan.png)
+![https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/irregular.png](https://raw.githubusercontent.com/wiki/jo-pol/DiBL/polar-images/irregular.png)
 
 
 ## Pattern of dots
