@@ -1,3 +1,5 @@
+![](http://jo-pol.github.io/DiBL/logo-big.png)
+
 [Outils en ligne](http://jo-pol.github.io/DiBL/)
 * [[À propos des grilles polaires]]
 * [[À propos du générateur de diagramme | générateur de diagramme]]

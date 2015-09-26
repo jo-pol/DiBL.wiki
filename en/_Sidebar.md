@@ -1,3 +1,5 @@
+![](http://jo-pol.github.io/DiBL/logo-big.png)
+
 [DiBL tools] on the web
   * [[About polar grids]]
   * [[About grounds | Tiled Templates]]
