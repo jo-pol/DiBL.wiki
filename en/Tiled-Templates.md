@@ -57,9 +57,9 @@ _[Bridges 2012]: Mathematics, Music, Art, Architecture, Culture, pages 191-198. 
 The image above contains a [graph] \(top center), a thread diagram of a [Rose ground] \(top right), experimental thread diagrams for Flanders: [1] \(left top) [2] \(right bottom, both have the same stitches but colors applied to different threads) and samples of actual lace with the Flanders grounds. Note that tension is not applied in the thread diagrams, applying color to the threads not only helps to analyse the flow of threads, but it also helps a trained eye to get near an impression of the texture. For example the straight threads under different angles in the left example stand out after applying colors.
 
 [graph]: http://web.uvic.ca/~vmi/papers/pairtraversal/2x4_12.png
-[Rose ground]: http://jo-pol.github.io/DiBL/grounds/index-dev.html?template=interleaved-2x4-pair&pattern=3&A1=tcptc&B1=tctc&C1=tcptc&D1=tctc&B2=tcptc&D2=tcptc
-[2]: http://jo-pol.github.io/DiBL/grounds/index-dev.html?template=flanders-3x2-thread&pattern=0&A1=rc&A2=lc&A3=ctc&B1=lc&B2=c&B3=ctc
-[1]: http://jo-pol.github.io/DiBL/grounds/index-dev.html?template=flanders-3x2-thread&A1=ctc&A2=tctc&A3=lc&B1=ctc&B2=ctc&B3=cr
+[Rose ground]: http://jo-pol.github.io/DiBL/grounds/index.html?template=interleaved-2x4-pair&pattern=3&A1=tcptc&B1=tctc&C1=tcptc&D1=tctc&B2=tcptc&D2=tcptc
+[2]: http://jo-pol.github.io/DiBL/grounds/index.html?template=flanders-3x2-thread&pattern=0&A1=rc&A2=lc&A3=ctc&B1=lc&B2=c&B3=ctc
+[1]: http://jo-pol.github.io/DiBL/grounds/index.html?template=flanders-3x2-thread&A1=ctc&A2=tctc&A3=lc&B1=ctc&B2=ctc&B3=cr
 
 
 ## Project status
