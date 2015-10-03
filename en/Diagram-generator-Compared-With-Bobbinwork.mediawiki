@@ -1,6 +1,6 @@
 {| class="wikitable"
 |
-| DiBL's [https://github.com/jo-pol/DiBL/wiki/Tiled-Templates Grounds]	 
+| DiBL's [https://github.com/jo-pol/DiBL/wiki/Diagram-generator Grounds]	 
 | [https://github.com/jo-pol/bobbinwork BobbinWork]	 
 |-
 | Execution environment

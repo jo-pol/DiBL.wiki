@@ -24,5 +24,5 @@ General Backgrounds
 * [[History | Background]]
 * Bobbin Lace [[concepts]]
 * Preliminary [design] thoughts
-* [[DiBL grounds Compared With Bobbinwork | Tiled templates Compared With Bobbinwork ]]
+* [[DiBL grounds Compared With Bobbinwork | Diagram generator Compared With Bobbinwork ]]
 [design]: https://cdn.rawgit.com/wiki/jo-pol/DiBL/BobbinLaceDiagramTemplates.pdf
