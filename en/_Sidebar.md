@@ -2,7 +2,7 @@
 
 [DiBL tools] on the web
   * [[About polar grids]]
-  * [[About grounds | Tiled Templates]]
+  * [[About grounds | Diagram generator]]
 [DiBL tools]: http://jo-pol.github.io/DiBL/
   
 InkScape Extensions
