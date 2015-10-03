@@ -61,6 +61,31 @@ The image above contains a [graph] \(top center), a thread diagram of a [Rose gr
 [2]: http://jo-pol.github.io/DiBL/grounds/index.html?template=flanders-3x2-thread&pattern=0&A1=rc&A2=lc&A3=ctc&B1=lc&B2=c&B3=ctc
 [1]: http://jo-pol.github.io/DiBL/grounds/index.html?template=flanders-3x2-thread&A1=ctc&A2=tctc&A3=lc&B1=ctc&B2=ctc&B3=cr
 
+More examples:
+[Paris / Kat](jo-pol.github.io/DiBL/grounds/index.html?template=diagonal-3x3-pair&pattern=4&flip=&A1=tctc&B1=tctc&C1=tctc&A2=tctc&B2=tctc&C2=tctc&A3=tctc&B3=tctc&C3=tctc"),
+[Torchon](jo-pol.github.io/DiBL/grounds/index.html?template=brick-3x3-thread&pattern=7&flip=&A1=tcptc&B1=tcptc&C1=tcptc&A2=tcptc&B2=tcptc&C2=tcptc&A3=tcptc&B3=tcptc&C3=tcptc"),
+[Rose](jo-pol.github.io/DiBL/grounds/index.html?template=interleaved-2x4-pair&pattern=3&flip=&A1=tcptc&B1=tc&C1=tcptc&D1=tc&A2=tcptc&B2=tcptc&C2=tcptc&D2=tcptc"),
+[Flanders](jo-pol.github.io/DiBL/grounds/index.html?template=flanders-3x2-thread&pattern=0&flip=&A1=tc&B1=tc&A2=tc&B2=tc&A3=tctc&B3=tctc"),
+[small snowflakes](jo-pol.github.io/DiBL/grounds/index.html?template=interleaved-2x4-pair&pattern=13&flip=&A1=tc&B1=tc&C1=tc&D1=tc&A2=tc&B2=tc&C2=tc&D2=tc"),
+odd fish (Milanese) variants:
+[36](jo-pol.github.io/DiBL/grounds/index.html?template=interleaved-4x2-pair&pattern=36&flip=&A1=tc&B1=tc&A2=tc&B2=tc&A3=tc&B3=tc&A4=tc&B4=tc"), 
+[39](jo-pol.github.io/DiBL/grounds/index.html?template=interleaved-4x2-pair&pattern=39&flip=&A1=tc&B1=tc&A2=tc&B2=tc&A3=tc&B3=tc&A4=tc&B4=tc"), 
+[43](jo-pol.github.io/DiBL/grounds/index.html?template=interleaved-4x2-pair&pattern=43&flip=&A1=tc&B1=tc&A2=tc&B2=tc&A3=tc&B3=tc&A4=tc&B4=tc"),
+[46](jo-pol.github.io/DiBL/grounds/index.html?template=interleaved-4x2-pair&pattern=46&flip=&A1=tc&B1=tc&A2=tc&B2=tc&A3=tc&B3=tc&A4=tc&B4=tc"),
+[48](jo-pol.github.io/DiBL/grounds/index.html?template=interleaved-4x2-pair&pattern=48&flip=&A1=tc&B1=tc&A2=tc&B2=tc&A3=tc&B3=tc&A4=tc&B4=tc"),
+[55](jo-pol.github.io/DiBL/grounds/index.html?template=interleaved-4x2-pair&pattern=55&flip=&A1=tc&B1=tc&A2=tc&B2=tc&A3=tc&B3=tc&A4=tc&B4=tc"),
+[66](jo-pol.github.io/DiBL/grounds/index.html?template=interleaved-4x2-pair&pattern=66&flip=&A1=tc&B1=tc&A2=tc&B2=tc&A3=tc&B3=tc&A4=tc&B4=tc"),
+[84](jo-pol.github.io/DiBL/grounds/index.html?template=interleaved-4x2-pair&pattern=84&flip=&A1=tc&B1=tc&A2=tc&B2=tc&A3=tc&B3=tc&A4=tc&B4=tc") &asymp;
+[85](jo-pol.github.io/DiBL/grounds/index.html?template=interleaved-4x2-pair&pattern=85&flip=&A1=tc&B1=tc&A2=tc&B2=tc&A3=tc&B3=tc&A4=tc&B4=tc")
+even:
+[44](jo-pol.github.io/DiBL/grounds/index.html?template=interleaved-4x2-pair&pattern=44&flip=&A1=tc&B1=tc&A2=tc&B2=tc&A3=tc&B3=tc&A4=tc&B4=tc"),
+[45](jo-pol.github.io/DiBL/grounds/index.html?template=interleaved-4x2-pair&pattern=45&flip=&A1=tc&B1=tc&A2=tc&B2=tc&A3=tc&B3=tc&A4=tc&B4=tc"),
+[61](jo-pol.github.io/DiBL/grounds/index.html?template=interleaved-4x2-pair&pattern=61&flip=&A1=tc&B1=tc&A2=tc&B2=tc&A3=tc&B3=tc&A4=tc&B4=tc"),
+[62](jo-pol.github.io/DiBL/grounds/index.html?template=interleaved-4x2-pair&pattern=62&flip=&A1=tc&B1=tc&A2=tc&B2=tc&A3=tc&B3=tc&A4=tc&B4=tc"),
+[76](jo-pol.github.io/DiBL/grounds/index.html?template=interleaved-4x2-pair&pattern=76&flip=&A1=tc&B1=tc&A2=tc&B2=tc&A3=tc&B3=tc&A4=tc&B4=tc"),
+[86](jo-pol.github.io/DiBL/grounds/index.html?template=interleaved-4x2-pair&pattern=86&flip=&A1=tc&B1=tc&A2=tc&B2=tc&A3=tc&B3=tc&A4=tc&B4=tc").
+Note that 84 and 85 may look the same, matching thread diagrams (not available) would reveal the difference in working order.
+
 
 ## Project status
 
