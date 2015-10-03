@@ -1,5 +1,3 @@
-# Diagram generator
-
 Color coded pair diagrams contain all information required to reproduce a piece of lace. 
 But only thread diagrams or the real lace reveal how individual threads run through a section. 
 Subtle changes in stitches may have a minor impact on the texture when working with a single type of thread, 
