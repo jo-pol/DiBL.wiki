@@ -3,6 +3,7 @@
 [DiBL tools] on the web
   * [[About polar grids]]
   * [[About grounds | Diagram generator]]
+
 [DiBL tools]: http://jo-pol.github.io/DiBL/
   
 InkScape Extensions
@@ -10,6 +11,7 @@ InkScape Extensions
   * [[polar | Polar Grids ]] / [regular] grids
   * [[Thread style]]
   * [grounds]
+
 [grounds]: http://web.uvic.ca/~vmi/laceTools/Inkscape1/inkscape1.html
 [regular]: http://web.uvic.ca/~vmi/laceTools/Inkscape1/inkscape1.html
 
@@ -25,4 +27,5 @@ General Backgrounds
 * Bobbin Lace [[concepts]]
 * Preliminary [design] thoughts
 * [[DiBL grounds Compared With Bobbinwork | Diagram generator Compared With Bobbinwork ]]
+
 [design]: https://cdn.rawgit.com/wiki/jo-pol/DiBL/BobbinLaceDiagramTemplates.pdf
